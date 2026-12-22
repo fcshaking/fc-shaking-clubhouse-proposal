@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FC SHAKING 클럽하우스 회비·친선 알림 (운영진 논의용)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F1EA,#141518);--ink:light-dark(#17171A,#F1EFE8);--card:light-dark(#fff,#202227);--line:light-dark(#D6D2C6,#373941);--mut:light-dark(#57534B,#ABA79D);--y:#FFD23F}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+.top{background:var(--y);color:#17171A;padding:22px 24px 0}
+.wrap{max-width:1240px;margin:0 auto}
+h1{margin:0;font-size:clamp(26px,4vw,40px);line-height:1.15;font-weight:900}
+.lede{margin:6px 0 16px;font-size:16px;max-width:72ch}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tabs a{flex:none;padding:12px 18px;border-radius:14px 14px 0 0;font-weight:700;font-size:15px;color:#17171A;text-decoration:none;min-height:44px}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.tabs a:not([aria-current]):hover{background:rgba(0,0,0,.08)}
+.tabs a:focus-visible,.ctl button:focus-visible,.dots button:focus-visible{outline:3px solid #2D6BFF;outline-offset:2px}
+main{padding:20px 24px 40px}
+.hands{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 20px;font-size:15px;color:var(--mut)}
+.hands b{color:var(--ink)}
+.stage{display:grid;grid-template-columns:200px 320px minmax(0,1fr);gap:28px;align-items:center}
+.side{display:flex;flex-direction:column;gap:20px}
+.actor{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.bub{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;font-size:15px;line-height:1.5;font-weight:500;width:100%}
+.bub:after{content:"";position:absolute;left:50%;bottom:-9px;width:16px;height:16px;margin-left:-8px;background:var(--card);border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line);transform:rotate(45deg)}
+.fig{width:150px;height:170px}.who{display:flex;flex-direction:column;align-items:center;gap:8px}
+.role{font-weight:900;font-size:15px;padding:6px 14px;border-radius:999px;color:#17171A}
+.phone{width:320px;height:640px;border-radius:48px;background:#121214;padding:11px;justify-self:center;box-shadow:0 0 0 2px light-dark(#121214,#4A4C55),0 18px 40px rgba(0,0,0,.18)}
+.scr{position:relative;width:100%;height:100%;border-radius:38px;overflow:hidden;background:#F5F4EF;color:#17171A;font-size:14px;line-height:1.5}
+.note{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:24px 26px}
+.cnt{font-size:14px;font-weight:700;color:var(--mut)}
+.note h2{margin:6px 0 12px;font-size:24px;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
+.need{background:light-dark(#FDE3E1,#4A1F1C);color:light-dark(#A61B1B,#FFB4AB)}
+.have{background:light-dark(#DDF3E4,#173A24);color:light-dark(#1F6B3A,#9FE0B4)}
+.fix{background:light-dark(#FFF0C7,#3D3010);color:light-dark(#7A5300,#FFD98A)}
+.hum{background:light-dark(#E6E2D8,#2C2D33);color:light-dark(#3F3C35,#D6D2C8)}
+.note p{margin:0 0 14px;font-size:16.5px}
+.dec{background:light-dark(#FFF7D6,#2E2A16);border-radius:14px;padding:14px 16px;font-size:15px}
+.dec b{display:block;margin-bottom:4px}
+.dec ul{margin:6px 0 0;padding-left:20px}
+.dec li{margin:2px 0}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ctl button{min-height:48px;padding:0 20px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:15px;cursor:pointer}
+.ctl button.go{background:#17171A;color:#fff;border-color:#17171A}
+:root[data-theme=dark] .ctl button.go{background:var(--y);color:#17171A;border-color:var(--y)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ctl button.go{background:var(--y);color:#17171A;border-color:var(--y)}}
+.ctl button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:2px;flex-wrap:wrap}
+.prog{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:-8px 0 -6px}
+.prog i{display:block;height:100%;width:0;background:light-dark(#17171A,var(--y));border-radius:3px}
+.phone{cursor:pointer}
+#spd{padding:0 14px;min-width:56px}
+.dots button{width:30px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dots i{display:block;width:10px;height:10px;border-radius:5px;background:var(--line);transition:width .2s}
+.dots button[aria-current=step] i{width:24px;background:var(--ink)}
+.foot{margin-top:18px;font-size:13px;color:var(--mut)}
+.lock{height:100%;background:#2B2F36;color:#fff;padding:92px 14px 0}
+.ld{text-align:center;font-size:21px;font-weight:500;margin-bottom:26px}
+.push{display:block;width:100%;text-align:left;border:0;background:rgba(255,255,255,.95);color:#17171A;border-radius:20px;padding:12px 14px;cursor:pointer}
+.push .ph1{display:flex;align-items:center;gap:7px;font-size:12px;color:#57534B;margin-bottom:5px}
+.push .ph1 em{margin-left:auto;font-style:normal}
+.push b{display:block;font-size:15px}
+.push span:last-child{display:block;font-size:14px;line-height:1.45;margin-top:2px}
+.logo{width:26px;height:26px;border-radius:8px;background:var(--y);color:#17171A;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;font-style:normal;flex:none}
+.logo.sm{width:20px;height:20px;border-radius:6px;font-size:8px}
+.app{height:100%;display:flex;flex-direction:column}
+.hd{padding:48px 18px 12px;display:flex;align-items:center;gap:9px}
+.hd span{margin-left:auto;font-size:13px;color:#57534B;font-weight:700}
+.bd{padding:0 14px;display:flex;flex-direction:column;gap:11px}
+.card{background:#fff;border-radius:18px;padding:15px;box-shadow:0 1px 0 #E3DFD5}
+.card small{font-size:12.5px;color:#57534B}
+.r{display:flex;align-items:center;gap:8px}
+.r .tg{margin-left:auto}
+.tg{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;background:#E9E6DD;color:#3F3C35;font-style:normal}
+.tg.ok{background:#DDF3E4;color:#1F6B3A}.tg.wait{background:#FFF0C7;color:#7A5300}
+.big{font-size:25px;font-weight:900;margin:4px 0 0}
+.h{font-size:17px;font-weight:700;margin:2px 0 10px}
+.sub{font-size:13px;color:#3F3C35}
+.acc{font-size:15px;font-weight:700;margin:4px 0 12px;line-height:1.45}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:12px;font-weight:700;font-size:15px;min-height:46px;cursor:pointer}
+.y{background:var(--y);color:#17171A}.g{background:#fff;color:#17171A;box-shadow:inset 0 0 0 1px #D6D2C6}
+.rw{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:8px 0;border-top:1px solid #EEEAE0}
+.rw:first-of-type{border-top:0}
+.lk{color:#1F57D6}
+.rsvp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.slots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.slots i{width:16px;height:16px;border-radius:50%;background:#E9E6DD}
+.slots i.f{background:#17171A}.slots i.me{background:var(--y);box-shadow:0 0 0 2px #17171A}
+.ban{border-radius:14px;padding:11px 13px;font-weight:700;font-size:14px}
+.ban.ok{background:#DDF3E4;color:#1F6B3A}.ban.wait{background:#FFF0C7;color:#7A5300}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid #D6D2C6;background:#fff;border-radius:14px;padding:11px 14px;margin-top:8px;cursor:pointer;color:#17171A}.opt b{display:block;font-size:16px}.opt span{font-size:13px;color:#57534B}.opt.tap{border-color:#FFB800}
+.ros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;margin:8px 0 10px;font-size:13px}.ros span{padding:3px 8px;border-radius:8px;background:#F2F0EA}.ros span.me{background:var(--y);font-weight:700}.ros span.w{background:#FFF0C7}
+.fld{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid #EEEAE0;font-size:14px}
+.fld:first-of-type{border-top:0}
+.file{display:flex;align-items:center;gap:8px;border:1.5px dashed #C9C4B7;border-radius:12px;padding:11px;font-size:13.5px}
+.file em{margin-left:auto;font-style:normal;color:#1F6B3A;font-weight:700}
+.ext{height:100%;background:#E9EEF3;padding:48px 14px 0;display:flex;flex-direction:column;gap:11px}
+.ext .eh{font-weight:900;font-size:16px;padding:0 4px}
+.hint{font-size:12.5px;color:#57534B;padding:0 4px;margin:0}
+.toast{position:absolute;left:14px;right:14px;bottom:26px;background:#17171A;color:#fff;border-radius:14px;padding:13px 15px;font-size:14px;line-height:1.45;animation:up .3s ease-out}
+.in{animation:in .35s ease-out}.drop{animation:drop .5s cubic-bezier(.2,.8,.2,1)}.pop{animation:pop .4s ease-out}
+.tap{animation:tap 1.4s ease-out infinite}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@keyframes drop{from{opacity:0;transform:translateY(-30px)}}
+@keyframes pop{from{opacity:0;transform:translateX(-18px) scale(.96)}}
+@keyframes tap{0%{box-shadow:0 0 0 0 rgba(255,184,0,.9)}100%{box-shadow:0 0 0 16px rgba(255,184,0,0)}}
+@media (prefers-reduced-motion:reduce){.in,.drop,.pop,.toast,.tap{animation:none}.tap{box-shadow:0 0 0 4px #FFB800}.dots i{transition:none}}
+.decide{display:none}
+.decide table{width:100%;border-collapse:collapse;background:var(--card);border-radius:18px;overflow:hidden}
+.decide th,.decide td{text-align:left;padding:12px 14px;border-top:1px solid var(--line);vertical-align:top;font-size:15px}
+.decide thead th{border-top:0;font-size:13px;color:var(--mut)}
+.decide h2{font-size:22px;margin:28px 0 10px}
+.decide h2:first-child{margin-top:0}
+.decide td b{font-weight:700}
+.pick{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--y);color:#17171A;margin-left:4px}
+body.dmode .flow{display:none}body.dmode .decide{display:block}
+@media (max-width:1000px){.stage{grid-template-columns:170px 320px;justify-content:center}.side{grid-column:1/-1}}
+@media (max-width:600px){.top{padding:18px 14px 0}main{padding:16px 14px 32px}.stage{grid-template-columns:minmax(0,1fr);gap:16px}.actor{flex-direction:row-reverse;align-items:center;text-align:left}.actor .bub{flex:1}.fig{width:72px;height:82px}.role{font-size:13px;padding:4px 10px}.bub:after{display:none}.phone{width:300px;height:600px}.ctl{gap:6px}.ctl button{padding:0 12px;font-size:14px}.dots button{width:22px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<h1>회비·친선 알림, 클럽하우스에선 이렇게 돌아가</h1>
+<p class="lede">운영진 논의용 예시 화면이야. 가만히 두면 전술판처럼 알아서 넘어가고, 폰 화면을 누르거나 다음 버튼 누르면 한 장씩 넘어가. 사람이 직접 해야 하는 건 캐릭터가 나와서 알려줘.<br><b>전제: 참석 응답(훈련·친선·대회)은 카톡 댓글 말고 전부 클럽하우스로.</b></p>
+<nav class="tabs" aria-label="흐름 고르기">
+<a href="#fee" data-sc="fee">① 정기 회비</a>
+<a href="#oneday" data-sc="oneday">② 훈련 참석·원데이</a>
+<a href="#friendly" data-sc="friendly">③ 친선·대회</a>
+<a href="#decide" data-sc="decide">④ 운영진이 정할 것</a>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<section class="flow" aria-live="polite">
+<p class="hands" id="hands"></p>
+<div class="stage">
+<div class="actor" id="actor"></div>
+<div class="phone"><div class="scr" id="scr"></div></div>
+<div class="side">
+<div class="note" id="note"></div>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+<div class="ctl">
+<button id="prev">← 이전</button>
+<div class="dots" id="dots"></div>
+<button id="next" class="go">다음 →</button>
+<button id="auto" aria-pressed="false">▶ 자동으로 넘기기</button>
+<button id="spd" aria-label="재생 속도">1x</button>
+</div>
+</div>
+</div>
+<p class="foot">화면 속 날짜·이름·숫자·계좌번호는 다 예시야. 키보드 ← → 로도 넘어가고, 스페이스는 멈추기.</p>
+</section>
+
+<section class="decide" id="decideSec">
+<h2>전제</h2>
+<p style="margin:0 0 8px;font-size:16.5px">참석 응답(훈련·친선·대회)을 카톡 공지 댓글 말고 <b>전부 클럽하우스로</b> 옮기기. 이게 돼야 순서·대기·알림·원데이 계좌 안내·출석 명단이 다 자동으로 돌아가.</p>
+<h2>희진 의견으로 정리한 것</h2>
+<table class="stack">
+<thead><tr><th>항목</th><th>이렇게</th></tr></thead>
+<tbody>
+<tr><td><b>안 고른 사람</b></td><td>마감 전날 알림 → 그래도 안 고르면 원데이로 자동 전환 + 전환 알림</td></tr>
+<tr><td><b>정기 입금 확인</b></td><td>마감 다음 날 총무가 한 번 (거래내역 올려서 고른 것과 비교)</td></tr>
+<tr><td><b>원데이 계좌 알림</b></td><td>참석 누를 때</td></tr>
+<tr><td><b>원데이·벌금 입금 확인</b></td><td>훈련 다음 날 운영진이 카뱅 보고 체크 → 안 낸 사람한테 알림</td></tr>
+<tr><td><b>원데이 냈는데 못 온 사람</b></td><td>총무가 확인해서 환불</td></tr>
+<tr><td><b>출석 기준</b></td><td>참석 응답 + 그날 운영진이 한 번 더 체크</td></tr>
+<tr><td><b>조끼 벌금</b></td><td>조끼는 기본 다 O, 출석 체크 때 안 가져온 사람만 운영진이 X → 벌금 알림</td></tr>
+<tr><td><b>친선·대회 신청</b></td><td>마감 시간 두고 선착순</td></tr>
+<tr><td><b>당일 취소</b></td><td>운영진한테 연락</td></tr>
+<tr><td><b>신청 순서 명단</b></td><td>모두 차례대로 볼 수 있게 (지금 카톡 댓글처럼)</td></tr>
+<tr><td><b>참석 → 불참 변경 기록</b></td><td>운영진만 볼 수 있게</td></tr>
+<tr><td><b>무응답 알림</b></td><td>마감 전에 한 번만</td></tr>
+</tbody>
+</table>
+<h2>아직 같이 정할 것</h2>
+<table class="stack">
+<thead><tr><th>정할 것</th><th>고를 수 있는 것</th></tr></thead>
+<tbody>
+<tr><td><b>정기/원데이 고르는 마감</b></td><td>첫 훈련 전날 / 매달 같은 날 (예: 5일)</td></tr>
+<tr><td><b>정기 골랐는데 알림에도 답이 없으면</b></td><td>그달은 원데이로 / 한 번 더 알림</td></tr>
+<tr><td><b>달 중간에 원데이 → 정기</b></td><td>바꿀 수 있게 / 한 달 고정</td></tr>
+<tr><td><b>골레이로 금액</b></td><td>4만 / 3만 (시트 1번 안건)</td></tr>
+<tr><td><b>원데이 입금 확인은 누가</b></td><td>그날 간 운영진 / 정해진 한 명</td></tr>
+</tbody>
+</table>
+<h2>먼저 확인할 것</h2>
+<table class="stack">
+<thead><tr><th>할 것</th><th>누가</th></tr></thead>
+<tbody>
+<tr><td>카뱅에서 모임통장 거래내역을 파일로 받는 방법</td><td>총무</td></tr>
+<tr><td>숨은 메뉴 '회비·모임통장 관리' 켜서 그 파일 올려보기</td><td>승아 언니</td></tr>
+<tr><td>운영진이 카뱅에서 모임통장 입금내역 볼 수 있는지</td><td>모임통장 만든 사람 (민지)</td></tr>
+<tr><td>지금 푸시가 언제 가는지 (공지 쓸 때, 일정 만들 때?)</td><td>승아 언니</td></tr>
+</tbody>
+</table>
+<h2>승아 언니 만들 순서 (제안)</h2>
+<p style="margin:0 0 8px;font-size:16.5px">만들 게 많아서 한 번에 다 되긴 힘들어. 효과 큰 것부터 하고, 안 되는 건 지금처럼 카톡이랑 총무 수기로 하면 돼.</p>
+<table class="stack">
+<thead><tr><th>순서</th><th>뭐 할지</th></tr></thead>
+<tbody>
+<tr><td><b>1. 있는 거 켜기</b></td><td>참석 응답은 클럽하우스로만 받기 · 숨은 회비 메뉴 켜서 거래내역 파일로 대조 · 출석은 참석 응답 기준으로</td></tr>
+<tr><td><b>2. 새로 만들기 (효과 큰 것)</b></td><td>정기/원데이 고르기 + 알림 (안 고르면 원데이로 자동 전환) · 원데이는 참석 누를 때 계좌 안내 · 친선·대회 인원·마감·선착순·대기</td></tr>
+<tr><td><b>3. 있으면 좋은 것</b></td><td>정기 안 낸 사람 알림 (지금 낼래 / 원데이로) · 조끼 X 체크 + 벌금 알림 · 원데이·벌금 입금 체크 화면 · 참석→불참 변경 기록 · 무응답 알림</td></tr>
+</tbody>
+</table>
+</section>
+</div>
+</main>
+<script>
+{
+const $ = id => document.getElementById(id);
+const PH = '<span class="ph1"><i class="logo sm">FC</i>FC SHAKING 클럽하우스<em>지금</em></span>';
+const lock = (date, t, b, tap = true) => `<div class="lock"><div class="ld">${date}</div><button class="push drop${tap ? ' tap' : ''}" data-go>${PH}<b>${t}</b><span>${b}</span></button></div>`;
+const app = (page, inner, toast = '') => `<div class="app"><div class="hd"><i class="logo">FC</i><b>FC SHAKING</b><span>${page}</span></div><div class="bd">${inner}</div>${toast ? `<div class="toast">${toast}</div>` : ''}</div>`;
+const acct = (tap, amt) => `<div class="card"><small>입금 계좌</small><div class="acc">카카오뱅크 모임통장<br>3333-00-0000000</div><button class="btn y${tap ? ' tap' : ''}" data-go>계좌 복사 (${amt})</button></div>`;
+const fee = chip => `<div class="card"><div class="r"><small>1월 회비</small>${chip}</div><div class="big">정기 50,000원</div><div class="sub">마감 1/7(목) · 첫 훈련 전날</div></div>`;
+const tip = '<p class="hint">자동이체 걸어두면 다음 달부턴 이것도 끝! 안 내면 이번 달은 나온 날만 원데이 2만.</p>';
+const fileIco = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3F3C35" stroke-width="1.8" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>';
+const upload = (date, tap) => `<div class="card"><small>${date}</small><div class="h">모임통장 거래내역 올리기</div><div class="file">${fileIco}거래내역_0108.xlsx<em>올림</em></div></div>${tap ? '<button class="btn y tap" data-go>대조하기</button>' : ''}`;
+const NM = ['김○○', '이○○', '박○○', '최○○', '정○○', '강○○', '조○○', '윤○○', '장○○', '임○○'];
+const roster = (n, me, wait) => '<div class="ros">' + NM.slice(0, n).map((x, i) => `<span${i === me - 1 ? ' class="me"' : ''}>${i + 1} ${i === me - 1 ? '나' : x}</span>`).join('') + (wait ? '<span class="w me">대기 1 나</span>' : '') + '</div>';
+const slots = (n, me, t = 12) => '<div class="slots" aria-hidden="true">' + Array.from({length: t}, (_, i) => `<i class="${i === me - 1 ? 'me' : i < n ? 'f' : ''}"></i>`).join('') + '</div>';
+
+const S = {
+fee: {
+  hands: '<span>사람 손 → <b>회원</b> 정기/원데이 고르기 + 입금</span><span><b>총무</b> 한 달에 1번 (파일 받기 → 올리기 → 비교·확정)</span><span><b>운영진</b> 없음</span>',
+  next: 'oneday',
+  steps: [
+  {who: 'auto', act: '달 시작 3일 전에 알아서 보냄. 사람은 아무것도 안 해도 돼.', k: 'l1',
+   scr: () => lock('12월 29일 화요일', '1월 회비 안내', '이번 달 정기야, 원데이야? 눌러서 골라줘 (정기는 1/7(목)까지 5만)'),
+   t: '달 시작 3일 전, 모두한테 알림 한 번', st: ['need', '구현 필요 · 예약 알림 (푸시 자체는 이미 있음)'],
+   b: '클럽하우스가 정해진 날 알아서 보내. 누르면 바로 고르는 화면으로 가.',
+   d: ['고르는 마감', ['첫 훈련 전날 (이 화면)', '매달 같은 날 (예: 5일)']]},
+  {who: 'member', act: '알림 눌러서 이번 달 "정기"나 "원데이" 고르기', k: 'pick',
+   scr: () => app('회비', '<div class="card"><small>1월 회비 · 1/7(목)까지 골라줘</small><div class="h">1월은 어떻게 할래?</div><button class="opt tap" data-go><b>정기 50,000원</b><span>한 달 훈련 다 · 첫 훈련 전날까지 입금</span></button><button class="opt"><b>원데이 20,000원</b><span>나온 날만 · 참석 누를 때마다 계좌 알려줄게</span></button></div><p class="hint">원데이를 고르면 ② 훈련 참석·원데이 흐름으로 가.</p>'),
+   t: '회원이 이번 달 정기/원데이 고르기', st: ['need', '구현 필요 · 정기/원데이 선택'],
+   b: '고른 게 클럽하우스에 남으니까 총무가 나중에 입금이랑 비교할 수 있어. 원데이도 미리 알 수 있고.'},
+  {who: 'member', act: '정기 골랐으면 바로 "계좌 복사"', k: 'fee',
+   scr: () => app('회비', fee('<i class="tg wait">정기 선택 · 입금 전</i>') + acct(true, '5만') + tip),
+   t: '정기 고르면 계좌 복사 버튼', st: ['need', '구현 필요 · 회비 안내 화면'],
+   b: '고른 것만 남기고 입금 확인은 총무가 한 번에 해. 회원이 "냈어요" 누를 필요는 없어.'},
+  {who: 'member', act: '카뱅 앱 열어서 붙여넣고 5만 보내기. 끝!', k: 'fee',
+   scr: () => app('회비', fee('<i class="tg wait">정기 선택 · 입금 전</i>') + acct(false, '5만') + tip, '계좌 복사됐어! 카뱅에서 붙여넣고 보내면 끝'),
+   t: '입금은 카뱅에서', st: ['hum', '사람이 하는 것'],
+   b: '카뱅 자동이체 한 번 걸어두면 다음 달부턴 입금도 안 해도 돼. 돈은 이걸로 끝이고, 훈련마다 참석/불참 체크는 정기도 똑같이 해 (② 흐름).'},
+  {who: 'auto', act: '마감 전날, 아직 안 고른 사람한테만 알림', k: 'l1b',
+   scr: () => lock('1월 6일 수요일', '1월 아직 안 골랐어!', '내일(1/7)까지 안 고르면 1월은 원데이로 자동으로 바뀌어. 눌러서 골라줘', false),
+   t: '안 고른 사람: 마감 전 알림 + 원데이 자동 전환', st: ['need', '구현 필요 · 안 고른 사람 알림·자동 전환'],
+   b: '마감 전날 한 번 알려주고, 그래도 안 고르면 그달은 원데이로 바뀌어. 바뀌면 "1월은 원데이로 바뀌었어" 알림도 한 번 가.'},
+  {who: 'auto', act: '정기 마감 다음 날 아침, 총무한테만 알림', k: 'l2',
+   scr: () => lock('1월 8일 금요일', '오늘 거래내역 올리는 날!', '총무님, 1월 정기 마감됐어. 모임통장 거래내역 올려줘'),
+   t: '마감 다음 날, 총무한테만 알림', st: ['fix', '조금 고치면 됨 · 업로드 주기 알림은 이미 있음'],
+   b: '지금도 1·3·6개월마다 거래내역 올리라는 알림이 있어. 이걸 매달 마감 다음 날로만 맞추면 돼.'},
+  {who: 'treasurer', act: '카뱅 앱 → 모임통장 거래내역을 파일로 받기', k: 'bank',
+   scr: () => `<div class="ext"><div class="eh">은행 앱 (카뱅)</div><div class="card"><small>모임통장 거래내역</small><div class="rw"><span>12/29 김○○</span><b>+50,000</b></div><div class="rw"><span>12/30 이○○</span><b>+50,000</b></div><div class="rw"><span>1/2 박○○</span><b>+20,000</b></div><div class="rw"><span>1/6 최○○</span><b>+50,000</b></div><button class="btn g tap" data-go style="margin-top:8px">파일로 받기</button></div><p class="hint">은행 앱 화면은 그림이야. 실제 메뉴 이름은 총무가 확인해줘.</p></div>`,
+   t: '총무: 카뱅에서 파일 받기', st: ['hum', '사람이 하는 것 · 한 달에 1번'],
+   b: '클럽하우스랑 카뱅을 바로 잇는 공식 방법이 없어서, 사람 손이 딱 한 번 필요한 곳이 여기야.',
+   d: ['먼저 확인', ['카뱅에서 모임통장 거래내역을 파일(엑셀)로 받는 방법 (총무)']]},
+  {who: 'treasurer', act: '클럽하우스 회비 관리에 그 파일 올리고 "대조하기"', k: 'up',
+   scr: () => app('총무 · 회비 관리', upload('1월 8일 (금) · 정기 마감 다음 날', true)),
+   t: '총무: 클럽하우스에 파일 올리기', st: ['have', '이미 있음 · 숨은 메뉴만 켜면 됨'],
+   b: '거래내역 파일 올리는 기능은 이미 만들어져 있어. 클럽 설정 → 메뉴에서 "회비·모임통장 관리"만 켜면 돼.'},
+  {who: 'treasurer', act: '고른 것 ↔ 입금 비교해서, 정기 골랐는데 안 낸 2명한테 알림 보내기', k: 'res',
+   scr: () => app('총무 · 회비 관리', '<div class="card in"><small>거래내역_0108.xlsx 올림 ✓</small><div class="h">1월 고른 것 ↔ 입금</div><div class="rw"><span>정기 고른 사람</span><b>14명</b></div><div class="rw"><span>└ 입금 확인</span><b>12명</b></div><div class="rw"><span>└ 입금 안 보임</span><b style="color:#A61B1B">2명</b></div><div class="rw"><span>원데이 고른 사람</span><b>5명</b></div><div class="rw"><span>아직 안 고름</span><b>1명</b></div><div class="rw"><span>이름 못 찾은 입금</span><b class="lk">1건 · 연결</b></div></div><button class="btn y tap" data-go>확정 · 입금 안 보인 2명한테 알림</button>'),
+   t: '총무: 고른 것이랑 입금 비교', st: ['fix', '조금 고치면 됨 · 대조는 있음, 선택이랑 비교하게'],
+   b: '회원이 고른 게 남아 있어서 "정기 골랐는데 안 낸 사람"이 바로 보여. 정기는 마감 다음 날 이렇게 한 번만 확인하면 끝이고, 버튼 한 번이면 그 사람들한테만 알림이 가.'},
+  {who: 'auto', act: '확정하면 알아서 반영. 낸 사람한텐 알림 안 감', k: 'fee',
+   scr: () => app('회비', fee('<i class="tg ok">1월 정기 ✓</i>') + acct(false, '5만') + tip),
+   t: '낸 사람: 화면에 "1월 정기 ✓"', st: ['need', '구현 필요 · 월 단위 정기 표시'],
+   b: '정기로 확인된 사람은 회비 화면에 표시만 돼. 알림은 안 보내서 조용해.'},
+  {who: 'auto', act: '총무가 보낸 알림이 그 사람한테만 가', k: 'l3',
+   scr: () => lock('1월 8일 금요일', '1월 정기 입금이 안 보여!', '정기 골랐는데 1/7까지 입금이 안 보여. 눌러서 지금 보낼지, 이번 달은 원데이로 할지 골라줘'),
+   t: '정기 골랐는데 안 낸 사람한테 알림', st: ['need', '구현 필요 · 미납 알림 (미납 명단은 이미 있음)'],
+   b: '총무가 한 명씩 카톡 안 해도 돼. 이름 다르게 보낸 경우면 운영진한테 말해달라고도 같이 써.'},
+  {who: 'member', act: '알림 눌러서 "지금 5만 보내기"나 "원데이로 바꾸기" 고르기', k: 'unpaid',
+   scr: () => app('회비', '<div class="card"><div class="r"><small>1월 회비</small><i class="tg" style="background:#FDE3E1;color:#A61B1B">정기 · 입금 안 보임</i></div><div class="h">어떻게 할래?</div><button class="opt tap" data-go><b>지금 5만 보내기</b><span>계좌 복사해서 보내면 1월 정기 그대로</span></button><button class="opt"><b>1월은 원데이로 바꾸기</b><span>나온 날만 2만 · 참석 누를 때 계좌 알려줄게</span></button></div><p class="hint">이미 보냈는데 이름이 다르면 운영진한테 말해줘.</p>'),
+   t: '회원이 다시 고르기: 지금 낼래, 원데이로 할래', st: ['need', '구현 필요 · 미입금 때 다시 고르기'],
+   b: '총무가 대신 정해주는 게 아니라 회원이 고르게 해. 원데이로 바꾸면 그날부터 ② 훈련 참석·원데이 흐름대로 가.',
+   d: ['알림에도 답이 없으면', ['그달은 원데이로 치기', '한 번 더 알림 (최대 2번)']]}
+  ]},
+oneday: {
+  hands: '<span>사람 손 → <b>회원</b> 매 훈련 참석/불참 체크 (정기·원데이 모두) + 원데이는 훈련 전 입금</span><span><b>운영진</b> 그날 출석·조끼 체크 + 다음 날 입금 확인</span><span><b>총무</b> 냈는데 못 온 사람 환불만</span>',
+  next: 'friendly',
+  steps: [
+  {who: 'member', act: '정기든 원데이든 매 훈련 전에 참석/불참 체크. 이 사람은 1월 원데이', k: 'rsvp',
+   scr: () => app('일정', '<div class="card"><div class="r"><small>1/15 (금) · 정기 훈련</small><i class="tg wait">1월 원데이</i></div><div class="h">이번 주 훈련 올 거야?</div><div class="rsvp"><button class="btn y tap" data-go>참석</button><button class="btn g">미정</button><button class="btn g">불참</button></div><div class="sub">참석 9 · 미정 2 · 불참 3 · 응답 마감 1/14(목) 22:00</div></div>'),
+   t: '매 훈련 전 참석/불참 체크 (정기도)', st: ['have', '이미 있음 · 참석 응답·응답 마감'],
+   b: '정기도 원데이도 훈련마다 똑같이 체크해. 이 응답이 그날 출석 명단의 기본이 되고, 원데이만 그다음에 계좌 안내가 떠.'},
+  {who: 'member', act: '참석 누르자마자 계좌가 같이 떠. "계좌 복사"', k: 'odpay',
+   scr: () => app('일정', '<div class="ban ok">참석으로 응답했어 ✓</div><div class="card"><div class="r"><small>1/15 원데이</small><i class="tg wait">입금 전</i></div><div class="big">20,000원</div><div class="sub">훈련 전까지 보내줘 · 1월 원데이 골랐어</div></div>' + acct(true, '2만')),
+   t: '원데이는 참석할 때마다 계좌 안내', st: ['need', '구현 필요 · 참석하면 원데이 계좌 안내'],
+   b: '원데이 고른 사람한테만 떠. 정기는 참석만 누르면 끝. 같은 내용이 푸시로도 가.'},
+  {who: 'member', act: '카뱅에서 2만 보내기. 훈련 전까지!', k: 'odpay',
+   scr: () => app('일정', '<div class="ban ok">참석으로 응답했어 ✓</div><div class="card"><div class="r"><small>1/15 원데이</small><i class="tg wait">입금 전</i></div><div class="big">20,000원</div><div class="sub">훈련 전까지 보내줘 · 1월 원데이 골랐어</div></div>' + acct(false, '2만'), '계좌 복사됐어! 카뱅에서 붙여넣고 보내면 끝'),
+   t: '입금은 카뱅에서', st: ['hum', '사람이 하는 것'],
+   b: '냈는데 못 오게 되면 총무가 따로 확인해서 환불해줘.'},
+  {who: 'staff', act: '그날 간 운영진: 응답 없이 온 사람 추가, 안 온 사람 빼기, 조끼 안 가져온 사람만 X → "확정"', k: 'att',
+   scr: () => app('운영진 · 출석', '<div class="card"><small>1/15 (금) 정기 훈련 · 참석 응답 9명 기준</small><div class="h">오늘 온 사람 · 조끼</div><div class="sub" style="margin:-4px 0 6px">조끼는 기본 다 O · 없는 사람만 눌러서 X</div><div class="rw"><span>김○○ <i class="tg">정기</i></span><b>출석 ✓ · 조끼 ✓</b></div><div class="rw"><span>이○○ <i class="tg wait">원데이</i></span><b>출석 ✓ · 조끼 ✓</b></div><div class="rw"><span>박○○ <i class="tg">정기</i></span><b>출석 ✓ · <span style="color:#A61B1B;background:#FDE2E2;padding:1px 6px;border-radius:6px">조끼 ✗</span></b></div><div class="rw"><span>정○○ <i class="tg wait">원데이</i> · 응답 없이 옴</span><b class="lk">+ 추가</b></div><div class="rw"><span>최○○ <i class="tg wait">원데이</i> · 안 옴</span><b style="color:#A61B1B">빼기</b></div></div><button class="btn y tap" data-go>출석·조끼 확정</button>'),
+   t: '운영진: 참석 응답에서 다른 것만 고치기', st: ['fix', '조금 고치면 됨 · 참석 응답·팀 명단은 이미 있음'],
+   b: '참석 응답이 기본이고 조끼도 기본 다 O라서, 운영진은 다른 것만 고치면 돼. 응답 없이 온 사람 추가, 안 온 사람 빼기, 조끼 안 가져온 사람만 X.'},
+  {who: 'auto', act: '확정하면 조끼 안 가져온 사람한테 벌금 알림', k: 'l1',
+   scr: () => lock('1월 15일 금요일', '오늘 조끼 안 가져왔어!', '조끼 벌금 1,000원 보내줘. 눌러서 계좌 복사', false),
+   t: '조끼 벌금은 따로 알림', st: ['need', '구현 필요 · 조끼 체크·벌금 알림'],
+   b: '응답 없이 와서 출석에 추가된 원데이 사람한테도 이때 계좌 알림이 같이 가.'},
+  {who: 'staff', act: '훈련 다음 날, 카뱅 모임통장 입금내역 보고 낸 사람 체크 → 안 낸 사람한테 알림', k: 'odchk',
+   scr: () => app('운영진 · 입금 확인', '<div class="card"><small>1/16 (토) · 어제 훈련</small><div class="h">원데이·벌금 입금 확인</div><div class="rw"><span>이○○ 원데이</span><b>20,000 ✓</b></div><div class="rw"><span>정○○ 원데이</span><b style="color:#A61B1B">20,000 ✗</b></div><div class="rw"><span>박○○ 조끼 벌금</span><b style="color:#A61B1B">1,000 ✗</b></div></div><button class="btn y tap" data-go>안 낸 2명한테 알림</button><p class="hint">입금내역은 카뱅 앱에서 보고 여기선 체크만.</p>'),
+   t: '운영진: 다음 날 입금 확인하고 직접 쪼기', st: ['need', '구현 필요 · 원데이 입금 체크 화면'],
+   b: '원데이랑 벌금은 그날 일이라 다음 날 바로 확인하는 게 깔끔해. 총무 월말 정리랑 따로 가.'},
+  {who: 'auto', act: '운영진이 누르면 안 낸 사람한테만 알림', k: 'l2',
+   scr: () => lock('1월 16일 토요일', '어제 원데이 2만이 아직 안 보여!', '다른 이름으로 보냈으면 운영진한테 말해줘. 눌러서 계좌 복사', false),
+   t: '안 낸 사람한테만 알림', st: ['need', '구현 필요 · 미납 알림'],
+   b: '낸 사람은 아무것도 안 와.'}
+  ]},
+friendly: {
+  hands: '<span>사람 손 → <b>운영진</b> 일정 올리기 + 당일 취소 연락 받기</span><span><b>회원</b> 참석·불참 버튼</span><span><b>총무</b> 없음</span>',
+  next: 'decide',
+  steps: [
+  {who: 'staff', act: '카톡 공지에 쓰던 걸 칸에 넣고 "올리기"', k: 'post',
+   scr: () => app('운영진 · 일정 올리기', '<div class="card"><div class="h">새 일정</div><div class="fld"><span>종류</span><b>친선</b></div><div class="fld"><span>상대</span><b>살풋FC</b></div><div class="fld"><span>날짜</span><b>12/25 (금) 11:00-13:00</b></div><div class="fld"><span>장소</span><b>평촌스마트스퀘어</b></div><div class="fld"><span>인원</span><b>최소 6 · 최대 10</b></div><div class="fld"><span>신청 마감</span><b>12/23 (수) 22:00</b></div></div><button class="btn y tap" data-go>올리기 · 모두에게 알림</button>'),
+   t: '운영진: 인원 넣어서 올리기', st: ['fix', '조금 고치면 됨 · 일정 올리기는 있음, 최소·최대 인원 칸 추가'],
+   b: '대회도 같은 화면이야. 최대 인원만 대회 규정대로 넣으면 돼. 신청 마감 시간도 같이 넣어.'},
+  {who: 'auto', act: '올리자마자 모두한테 알림 한 번', k: 'l1',
+   scr: () => lock('12월 20일 일요일', '12/25(금) 친선 vs 살풋FC', '최소 6·최대 10명, 12/23(수) 22시 마감! 먼저 누른 순서대로'),
+   t: '카톡 공지 대신 알림 한 번', st: ['need', '구현 필요 · 신청 열림 알림'],
+   b: '불참도 버튼이라서 "눈물 이모티콘" 대신 불참만 누르면 돼.'},
+  {who: 'member', act: '"참석" 누르기', k: 'apply',
+   scr: () => app('일정', '<div class="card"><small>친선 · 12/25 (금) 11:00-13:00</small><div class="h" style="margin-bottom:4px">vs 살풋FC</div><div class="sub">평촌스마트스퀘어 풋살장 · 갓길 주차 가능</div>' + '<div class="r" style="margin-top:10px"><b>신청 7 / 10</b><i class="tg ok">최소 6 ✓</i></div>' + roster(7, 0) + '<div class="rsvp" style="grid-template-columns:2fr 1fr"><button class="btn y tap" data-go>참석</button><button class="btn g">불참</button></div></div>'),
+   t: '누른 순서대로 줄 서기', st: ['need', '구현 필요 · 최소/최대 인원·신청 순서 (참석 버튼은 있음)'],
+   b: '선착순이야. 누가 몇 번째로 신청했는지 지금 카톡 댓글처럼 모두 차례대로 볼 수 있어. 참석 응답을 클럽하우스로 다 옮겨야 되는 부분이야.'},
+  {who: 'member', act: '몇 번째인지 바로 확인. 못 가면 "불참으로 바꾸기"', k: 'apply',
+   scr: () => app('일정', '<div class="card"><small>친선 · 12/25 (금) 11:00-13:00</small><div class="h" style="margin-bottom:4px">vs 살풋FC</div><div class="sub">평촌스마트스퀘어 풋살장 · 갓길 주차 가능</div>' + '<div class="r" style="margin-top:10px"><b>신청 8 / 10</b><i class="tg ok">최소 6 ✓</i></div>' + roster(8, 8) + '<div class="ban ok">참석 확정! 8번째야</div><button class="btn g" data-go style="margin-top:10px">불참으로 바꾸기</button></div>'),
+   t: '최대 인원 안이면 바로 확정', st: ['need', '구현 필요'],
+   b: '불참으로 바꾸면 자리가 대기 1번한테 자동으로 넘어가.'},
+  {who: 'member', act: '다 찼으면 버튼이 "대기 신청"으로 바뀌어. 누르기', k: 'apply',
+   scr: () => app('일정', '<div class="card"><small>친선 · 12/25 (금) 11:00-13:00</small><div class="h" style="margin-bottom:4px">vs 살풋FC</div><div class="sub">평촌스마트스퀘어 풋살장 · 갓길 주차 가능</div>' + '<div class="r" style="margin-top:10px"><b>신청 10 / 10 · 다 찼어</b></div>' + roster(10, 0) + '<div class="rsvp" style="grid-template-columns:2fr 1fr"><button class="btn y tap" data-go>대기 신청</button><button class="btn g">불참</button></div></div>'),
+   t: '인원 차면 "대기 신청" 버튼', st: ['need', '구현 필요 · 대기 순서'],
+   b: '지금 "인원 초과돼도 댓글 달기"랑 똑같아. 대기 순서도 누른 순서대로.'},
+  {who: 'member', act: '대기 몇 번인지 바로 확인', k: 'apply',
+   scr: () => app('일정', '<div class="card"><small>친선 · 12/25 (금) 11:00-13:00</small><div class="h" style="margin-bottom:4px">vs 살풋FC</div><div class="sub">평촌스마트스퀘어 풋살장 · 갓길 주차 가능</div>' + '<div class="r" style="margin-top:10px"><b>신청 10 / 10 · 대기 1</b></div>' + roster(10, 0, true) + '<div class="ban wait">대기 1번이야. 자리 나면 바로 알려줄게</div><button class="btn g" data-go style="margin-top:10px">대기 취소</button></div>'),
+   t: '대기도 명단에 순서대로', st: ['need', '구현 필요'],
+   b: '누가 빠지면 대기 1번이 자동으로 올라가.'},
+  {who: 'staff', act: '명단이랑 변경 기록 확인. 당일 취소 연락 오면 여기서 "취소 처리"', k: 'roster',
+   scr: () => app('운영진 · 신청 현황', '<div class="card"><small>친선 · 12/25 (금) vs 살풋FC</small><div class="h">확정 10 · 대기 1 · 응답 없음 9</div>' + roster(10, 0) + '</div><div class="card"><small>변경 기록 (운영진만 보여)</small><div class="rw"><span>이○○ 참석 → 불참</span><span>12/22 21:10</span></div><div class="rw"><span>장○○ 대기 → 확정</span><span>12/22 21:10</span></div><div class="rw"><span>박○○ 참석 → 불참</span><span>12/21 09:02</span></div></div><button class="btn y tap" data-go>당일 취소 처리</button>'),
+   t: '운영진: 명단 + 변경 기록', st: ['need', '구현 필요 · 신청 현황·변경 기록'],
+   b: '참석했다가 불참으로 바꾼 사람, 대기에서 올라온 사람이 시간이랑 같이 남아. 회원들은 순서 명단만 보고, 이 기록은 운영진만 봐. 당일 취소는 운영진한테 연락 → 여기서 처리.'},
+  {who: 'auto', act: '대기 1번을 자동으로 올리고 알림', k: 'l2',
+   scr: () => lock('12월 25일 금요일', '자리 났어! 12/25 친선 참석 확정', '못 가면 클럽하우스에서 불참 눌러줘. 다음 대기한테 넘어가'),
+   t: '빠지면 대기 1번 자동 승격', st: ['need', '구현 필요 · 자동 승격 알림'],
+   b: '운영진이 대기한테 따로 연락 안 해도 돼.'},
+  {who: 'auto', act: '마감 전에 응답 안 한 사람한테만 한 번', k: 'l3',
+   scr: () => lock('12월 23일 수요일', '오늘 22시 마감! 12/25 친선', '아직 응답 안 했어. 참석·불참만 눌러줘', false),
+   t: '무응답 알림은 마감 전에 한 번만', st: ['need', '구현 필요 · 무응답 알림'],
+   b: '불참이라도 누른 사람, 인원 다 찼을 땐 안 가.'}
+  ]}
+};
+
+const R = {
+  member: {name: '회원', c: '#FFD23F'},
+  treasurer: {name: '총무', c: '#6E9BFF'},
+  staff: {name: '운영진', c: '#FF9C5B'},
+  auto: {name: '클럽하우스가 자동으로', c: '#E6E2D8'}
+};
+const person = c => `<svg class="fig" viewBox="0 0 150 170" aria-hidden="true"><circle cx="98" cy="40" r="14" fill="#2B2420"/><circle cx="75" cy="48" r="26" fill="#F2C9A5"/><path d="M49 48a26 26 0 0 1 52 0c-10-9-20-11-26-10-8 1-17 5-26 10z" fill="#2B2420"/><circle cx="66" cy="52" r="2.6" fill="#2B2420"/><circle cx="84" cy="52" r="2.6" fill="#2B2420"/><path d="M68 61q7 6 14 0" stroke="#2B2420" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M33 168q0-70 42-74q42 4 42 74z" fill="${c}"/><path d="M106 104 118 128" stroke="${c}" stroke-width="13" stroke-linecap="round"/><rect x="108" y="108" width="20" height="34" rx="4" fill="#151515"/><circle cx="117" cy="136" r="7" fill="#F2C9A5"/></svg>`;
+const bot = `<svg class="fig" viewBox="0 0 150 170" aria-hidden="true"><rect x="27" y="30" width="96" height="96" rx="26" fill="#FFD23F"/><text x="75" y="91" text-anchor="middle" font-size="34" font-weight="900" fill="#17171A" font-family="Noto Sans KR, sans-serif">FC</text><circle cx="114" cy="122" r="22" fill="#17171A"/><circle cx="114" cy="122" r="13" fill="none" stroke="#fff" stroke-width="3"/><path d="M114 114v8l5 4" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+
+let sc = 'fee', i = 0, lastK = '', lastWho = '', timer = 0;
+
+function render() {
+  const dmode = sc === 'decide';
+  document.body.classList.toggle('dmode', dmode);
+  for (const a of document.querySelectorAll('.tabs a')) { if (a.dataset.sc === sc) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  if (dmode) { stopAuto(); return; }
+  const F = S[sc], s = F.steps[i], r = R[s.who], n = F.steps.length;
+  $('hands').innerHTML = F.hands;
+  const actor = $('actor');
+  actor.innerHTML = `<div class="bub">${s.act}</div><div class="who">${s.who === 'auto' ? bot : person(r.c)}<span class="role" style="background:${r.c}">${r.name}</span></div>`;
+  if (s.who !== lastWho || s.k !== lastK) { actor.classList.remove('pop'); void actor.offsetWidth; actor.classList.add('pop'); }
+  const scr = $('scr');
+  scr.innerHTML = s.scr();
+  if (s.k !== lastK) { scr.classList.remove('in'); void scr.offsetWidth; scr.classList.add('in'); }
+  lastK = s.k; lastWho = s.who; el = 0; $('prog').style.width = '0%';
+  const d = s.d ? `<div class="dec"><b>운영진이 정할 것 · ${s.d[0]}</b><ul>${s.d[1].map(o => `<li>${o}</li>`).join('')}</ul></div>` : '';
+  $('note').innerHTML = `<div class="cnt">${i + 1} / ${n}</div><h2>${s.t}</h2><div class="chips"><span class="chip ${s.st[0]}">${s.st[1]}</span></div><p>${s.b}</p>${d}`;
+  $('dots').innerHTML = F.steps.map((_, k) => `<button data-k="${k}" aria-label="${k + 1}단계"${k === i ? ' aria-current="step"' : ''}><i></i></button>`).join('');
+  $('prev').disabled = i === 0;
+  const last = i === n - 1;
+  $('next').textContent = last ? (F.next === 'decide' ? '정할 것 보기 →' : `다음 흐름: ${F.next === 'oneday' ? '② 훈련 참석·원데이' : '③ 친선·대회'} →`) : '다음 →';
+  try { window.claude?.hot?.snapshot?.(() => ({sc, i})); } catch (e) {}
+}
+function go(k) {
+  const n = S[sc].steps.length;
+  if (k >= n) { setSc(S[sc].next, 0); return; }
+  i = Math.max(0, Math.min(n - 1, k)); render();
+}
+function setSc(name, k) {
+  sc = S[name] || name === 'decide' ? name : 'fee'; i = k || 0; lastK = ''; lastWho = '';
+  const h = sc === 'decide' || i === 0 ? sc : `${sc}-${i + 1}`;
+  if (location.hash.slice(1) !== h) history.replaceState(null, '', '#' + h);
+  render();
+}
+function fromHash() {
+  const m = location.hash.slice(1).match(/^(fee|oneday|friendly|decide)(?:-(\d+))?$/);
+  if (!m) return setSc('fee', 0);
+  const k = m[2] ? Math.min(+m[2] - 1, (S[m[1]]?.steps.length || 1) - 1) : 0;
+  sc = m[1]; i = k; lastK = ''; lastWho = ''; render();
+}
+const SPEEDS = [1, 1.5, 0.75];
+let playing = false, el = 0, last = 0, sp = 0;
+const dur = s => Math.max(5500, Math.min(11000, 2600 + (s.act.length + s.t.length + s.b.length) * 30));
+function stopAuto() { playing = false; $('auto').setAttribute('aria-pressed', 'false'); $('auto').textContent = '▶ 자동으로 넘기기'; }
+function startAuto() { if (sc === 'decide') return; playing = true; last = Date.now(); $('auto').setAttribute('aria-pressed', 'true'); $('auto').textContent = '❚❚ 멈추기'; }
+$('auto').addEventListener('click', () => playing ? stopAuto() : startAuto());
+$('spd').addEventListener('click', () => { sp = (sp + 1) % SPEEDS.length; $('spd').textContent = SPEEDS[sp] + 'x'; });
+setInterval(() => {
+  const t = Date.now(), dt = last ? Math.min(t - last, 300) : 0; last = t;
+  if (sc === 'decide') return;
+  const d = dur(S[sc].steps[i]);
+  if (playing) { el += dt * SPEEDS[sp]; if (el >= d) { go(i + 1); return; } }
+  $('prog').style.width = Math.min(100, el / d * 100) + '%';
+}, 80);
+$('prev').addEventListener('click', () => go(i - 1));
+$('next').addEventListener('click', () => go(i + 1));
+$('dots').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(+b.dataset.k); });
+document.querySelector('.phone').addEventListener('click', () => go(i + 1));
+document.querySelector('.tabs').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); setSc(a.dataset.sc, 0); if (a.dataset.sc !== 'decide' && !playing) startAuto(); });
+addEventListener('hashchange', fromHash);
+addEventListener('keydown', e => {
+  if (sc === 'decide' || e.target.closest('input,textarea')) return;
+  if (e.key === 'ArrowRight') go(i + 1); else if (e.key === 'ArrowLeft') go(i - 1); else if (e.key === ' ') { e.preventDefault(); playing ? stopAuto() : startAuto(); }
+});
+const start = d => { if (d && d.sc && !location.hash) { sc = d.sc; i = d.i || 0; render(); } else fromHash(); startAuto(); };
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>
