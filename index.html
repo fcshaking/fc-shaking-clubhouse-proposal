@@ -127,6 +127,14 @@ body.dmode .flow{display:none}body.dmode .decide{display:block}
 @media (max-width:1000px){.stage{grid-template-columns:170px 320px;justify-content:center}.side{grid-column:1/-1}}
 @media (max-width:600px){.top{padding:18px 14px 0}main{padding:16px 14px 32px}.stage{grid-template-columns:minmax(0,1fr);gap:16px}.actor{flex-direction:row-reverse;align-items:center;text-align:left}.actor .bub{flex:1}.fig{width:72px;height:82px}.role{font-size:13px;padding:4px 10px}.bub:after{display:none}.phone{width:300px;height:600px}.ctl{gap:6px}.ctl button{padding:0 12px;font-size:14px}.dots button{width:22px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+.top{padding:14px 24px 0}
+h1{font-size:clamp(22px,2.4vw,30px)}
+.lede{margin:4px 0 10px;font-size:14.5px;max-width:none;line-height:1.55}
+.tabs a{padding:9px 16px;min-height:38px;font-size:14.5px}
+main{padding:12px 24px 20px}
+.hands{margin:0 0 10px;font-size:14px}
+.foot{display:none}
+.phone{flex:none}
 @media (max-width:600px){
 .lede,.hands,.foot,.tabs .lg{display:none}
 .top{padding:10px 12px 0}
@@ -176,7 +184,7 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 <header class="top">
 <div class="wrap">
 <h1>회비·친선 알림, 클럽하우스에선 이렇게 돌아가</h1>
-<p class="lede">운영진 논의용 예시 화면이야. 가만히 두면 전술판처럼 알아서 넘어가고, 폰 화면을 누르거나 다음 버튼 누르면 한 장씩 넘어가. 사람이 직접 해야 하는 건 캐릭터가 나와서 알려줘.<br><b>전제: 참석 응답(훈련·친선·대회)은 카톡 댓글 말고 전부 클럽하우스로.</b></p>
+<p class="lede">운영진 논의용 예시야. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. (이름·숫자·계좌는 다 예시)<br><b>전제: 참석 응답(훈련·친선·대회)은 카톡 댓글 말고 전부 클럽하우스로.</b></p>
 <nav class="tabs" aria-label="흐름 고르기">
 <a href="#fee" data-sc="fee">① <span class="lg">정기 </span>회비</a>
 <a href="#oneday" data-sc="oneday">② 훈련<span class="lg"> 참석·원데이</span></a>
@@ -468,8 +476,14 @@ const MQ = matchMedia('(max-width:600px)');
 function autoLbl() { const m = MQ.matches; $('auto').setAttribute('aria-pressed', String(playing)); $('auto').setAttribute('aria-label', playing ? '멈추기' : '자동으로 넘기기'); $('auto').textContent = playing ? (m ? '❚❚' : '❚❚ 멈추기') : (m ? '▶' : '▶ 자동으로 넘기기'); }
 function fitScr() {
   const scr = $('scr'), ph = scr.parentElement;
-  scr.style.zoom = '';
-  if (!MQ.matches || sc === 'decide') return;
+  scr.style.zoom = ''; ph.style.zoom = '';
+  if (sc === 'decide') return;
+  if (!MQ.matches) {
+    if (innerWidth <= 1000) return;
+    const top = document.querySelector('.stage').getBoundingClientRect().top + scrollY;
+    ph.style.zoom = Math.max(0.6, Math.min(1, (innerHeight - top - 16) / ph.offsetHeight)).toFixed(3);
+    return;
+  }
   const k = Math.min(1.15, ph.clientWidth / scr.offsetWidth, (ph.clientHeight - 6) / scr.offsetHeight);
   scr.style.zoom = k.toFixed(3);
 }
