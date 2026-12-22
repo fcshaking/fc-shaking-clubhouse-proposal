@@ -127,6 +127,48 @@ body.dmode .flow{display:none}body.dmode .decide{display:block}
 @media (max-width:1000px){.stage{grid-template-columns:170px 320px;justify-content:center}.side{grid-column:1/-1}}
 @media (max-width:600px){.top{padding:18px 14px 0}main{padding:16px 14px 32px}.stage{grid-template-columns:minmax(0,1fr);gap:16px}.actor{flex-direction:row-reverse;align-items:center;text-align:left}.actor .bub{flex:1}.fig{width:72px;height:82px}.role{font-size:13px;padding:4px 10px}.bub:after{display:none}.phone{width:300px;height:600px}.ctl{gap:6px}.ctl button{padding:0 12px;font-size:14px}.dots button{width:22px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media (max-width:600px){
+.lede,.hands,.foot,.tabs .lg{display:none}
+.top{padding:10px 12px 0}
+.top h1{font-size:16px;line-height:1.3;margin:0 0 6px}
+.tabs a{padding:8px 11px;font-size:13px;min-height:36px;border-radius:10px 10px 0 0}
+body:not(.dmode){height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+body:not(.dmode) main{flex:1;min-height:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));display:flex}
+body:not(.dmode) main>.wrap{flex:1;min-height:0;display:flex;flex-direction:column;width:100%}
+body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
+.stage{flex:1;min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.actor{flex:none;gap:8px}
+.actor .fig{width:40px;height:46px}
+.who{gap:2px}
+.role{font-size:11px;padding:2px 8px}
+.bub{font-size:14px;padding:8px 11px;border-radius:12px;line-height:1.4}
+.phone{flex:1;min-height:0;width:auto;height:auto;padding:2px 0 0;background:none;border-radius:0;box-shadow:none;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}
+.phone .scr{flex:none;width:300px;height:auto;border-radius:24px;box-shadow:0 0 0 1.5px var(--line),0 6px 18px rgba(0,0,0,.08)}
+.phone .scr:has(.toast){padding-bottom:76px}
+.app{height:auto}
+.hd{padding:14px 16px 10px}
+.bd{padding-bottom:14px}
+.lock{height:auto;padding:28px 14px 22px}
+.ld{font-size:17px;margin-bottom:16px}
+.side{flex:none;gap:8px}
+.note{padding:11px 14px;border-radius:16px}
+.note .cnt{font-size:12px}
+.note h2{font-size:17px;margin:2px 0 6px}
+.chips{margin-bottom:6px}
+.chip{font-size:11.5px;padding:3px 9px}
+.note p{font-size:14px;margin:0 0 6px;line-height:1.5}
+.dec{padding:8px 11px;font-size:13px}
+.dec b{display:inline}
+.dec b:after{content:" :"}
+.dec ul{display:inline;margin:0;padding:0;list-style:none}
+.dec li{display:inline}
+.dec li+li:before{content:" / "}
+.prog{margin:0;height:4px}
+.ctl{flex-wrap:nowrap;gap:6px}
+.dots{display:none}
+.ctl button{flex:1;min-height:42px;padding:0 6px;font-size:13.5px;border-radius:12px}
+#auto,#spd{flex:none;min-width:46px;padding:0 10px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -136,10 +178,10 @@ body.dmode .flow{display:none}body.dmode .decide{display:block}
 <h1>회비·친선 알림, 클럽하우스에선 이렇게 돌아가</h1>
 <p class="lede">운영진 논의용 예시 화면이야. 가만히 두면 전술판처럼 알아서 넘어가고, 폰 화면을 누르거나 다음 버튼 누르면 한 장씩 넘어가. 사람이 직접 해야 하는 건 캐릭터가 나와서 알려줘.<br><b>전제: 참석 응답(훈련·친선·대회)은 카톡 댓글 말고 전부 클럽하우스로.</b></p>
 <nav class="tabs" aria-label="흐름 고르기">
-<a href="#fee" data-sc="fee">① 정기 회비</a>
-<a href="#oneday" data-sc="oneday">② 훈련 참석·원데이</a>
-<a href="#friendly" data-sc="friendly">③ 친선·대회</a>
-<a href="#decide" data-sc="decide">④ 운영진이 정할 것</a>
+<a href="#fee" data-sc="fee">① <span class="lg">정기 </span>회비</a>
+<a href="#oneday" data-sc="oneday">② 훈련<span class="lg"> 참석·원데이</span></a>
+<a href="#friendly" data-sc="friendly">③ 친선<span class="lg">·대회</span></a>
+<a href="#decide" data-sc="decide">④ <span class="lg">운영진이 </span>정할 것</a>
 </nav>
 </div>
 </header>
@@ -398,7 +440,8 @@ function render() {
   $('dots').innerHTML = F.steps.map((_, k) => `<button data-k="${k}" aria-label="${k + 1}단계"${k === i ? ' aria-current="step"' : ''}><i></i></button>`).join('');
   $('prev').disabled = i === 0;
   const last = i === n - 1;
-  $('next').textContent = last ? (F.next === 'decide' ? '정할 것 보기 →' : `다음 흐름: ${F.next === 'oneday' ? '② 훈련 참석·원데이' : '③ 친선·대회'} →`) : '다음 →';
+  $('next').textContent = last ? (F.next === 'decide' ? (MQ.matches ? '정할 것 →' : '정할 것 보기 →') : (MQ.matches ? '다음 흐름 →' : `다음 흐름: ${F.next === 'oneday' ? '② 훈련 참석·원데이' : '③ 친선·대회'} →`)) : '다음 →';
+  fitScr();
   try { window.claude?.hot?.snapshot?.(() => ({sc, i})); } catch (e) {}
 }
 function go(k) {
@@ -421,8 +464,19 @@ function fromHash() {
 const SPEEDS = [1, 1.5, 0.75];
 let playing = false, el = 0, last = 0, sp = 0;
 const dur = s => Math.max(5500, Math.min(11000, 2600 + (s.act.length + s.t.length + s.b.length) * 30));
-function stopAuto() { playing = false; $('auto').setAttribute('aria-pressed', 'false'); $('auto').textContent = '▶ 자동으로 넘기기'; }
-function startAuto() { if (sc === 'decide') return; playing = true; last = Date.now(); $('auto').setAttribute('aria-pressed', 'true'); $('auto').textContent = '❚❚ 멈추기'; }
+const MQ = matchMedia('(max-width:600px)');
+function autoLbl() { const m = MQ.matches; $('auto').setAttribute('aria-pressed', String(playing)); $('auto').setAttribute('aria-label', playing ? '멈추기' : '자동으로 넘기기'); $('auto').textContent = playing ? (m ? '❚❚' : '❚❚ 멈추기') : (m ? '▶' : '▶ 자동으로 넘기기'); }
+function fitScr() {
+  const scr = $('scr'), ph = scr.parentElement;
+  scr.style.zoom = '';
+  if (!MQ.matches || sc === 'decide') return;
+  const k = Math.min(1.15, ph.clientWidth / scr.offsetWidth, (ph.clientHeight - 6) / scr.offsetHeight);
+  scr.style.zoom = k.toFixed(3);
+}
+addEventListener('resize', () => { autoLbl(); fitScr(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitScr);
+function stopAuto() { playing = false; autoLbl(); }
+function startAuto() { if (sc === 'decide') return; playing = true; last = Date.now(); autoLbl(); }
 $('auto').addEventListener('click', () => playing ? stopAuto() : startAuto());
 $('spd').addEventListener('click', () => { sp = (sp + 1) % SPEEDS.length; $('spd').textContent = SPEEDS[sp] + 'x'; });
 setInterval(() => {
