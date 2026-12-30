@@ -277,9 +277,9 @@ cal: {
   next: 'test',
   steps: [
   {who: 'member', act: '(원하면 한 번만) 내 기록 → "📅 내 캘린더에 연결"', k: 'c1',
-   scr: () => app('내 기록', `<div class="card"><b>📅 내 캘린더에 연결</b><div class="sub" style="margin:6px 0 10px">경기 확정된 친선 중 내가 참석인 것만 들어가요. 불참으로 바꾸거나 취소되면 빠져요.</div><button class="btn y tap" data-go>애플 캘린더 (아이폰·맥)</button><div class="rsvp" style="grid-template-columns:1fr 1fr;margin-top:8px"><button class="btn g">구글 캘린더</button><button class="btn g" style="font-size:13px">다른 캘린더 · 링크 복사</button></div><p class="hint" style="padding:0;margin-top:8px">링크는 나만 쓰기 · 남한테 보내면 내 경기 일정이 보여요</p></div>`),
+   scr: () => app('내 기록', `<div class="card"><b>📅 내 캘린더에 연결</b><div class="sub" style="margin:6px 0 10px">경기 확정된 친선 중 내가 참석인 것만 들어가요. 불참으로 바꾸거나 취소되면 빠져요.</div><button class="btn y tap" data-go>애플 캘린더 (아이폰·맥)</button><div class="rsvp" style="grid-template-columns:1fr 1fr;margin-top:8px"><button class="btn g">구글 캘린더</button><button class="btn g" style="font-size:13px">다른 캘린더 · 링크 복사</button></div><p class="hint" style="padding:0;margin-top:8px">아이폰·맥은 구독할 때 자동 업데이트를 "매주" 말고 <b>매시간</b>이나 <b>매일</b>로 골라 주세요 · 링크는 나만 쓰기</p></div>`),
    t: '회원: 내 캘린더에 연결 (구독)', st: [['tst', '화면 테스트함 · 폰·PC'], ['need', '서버 · 내 전용 링크 + 캘린더 파일']],
-   b: '구독 링크는 표준 형식이라 애플 캘린더, 구글 캘린더, 아웃룩처럼 링크 구독이 되는 캘린더면 다 돼. 한 번 연결하면 끝이고, 싫으면 캘린더에서 구독만 지우면 돼.'},
+   b: '구독 링크는 표준 형식이라 애플 캘린더, 구글 캘린더, 아웃룩처럼 링크 구독이 되는 캘린더면 다 돼. 애플은 구독할 때 자동 업데이트 간격을 고르는데, 기본이 "매주"라 매시간이나 매일로 안내해야 해. 갤럭시는 구글 캘린더로 연결돼서 구글이랑 같고, 구글은 간격을 못 골라 (구글이 알아서 몇 시간~하루마다 받아옴).'},
   {who: 'auto', act: '확정된 경기 중 내가 참석인 것만 내 캘린더에', k: 'c2',
    scr: () => `<div class="ext"><div class="eh">내 캘린더 앱</div><div class="card"><small>1월 9일 토요일</small><div class="rw"><span>⚽ 친선 vs ○○FC<br><small>우리 구장 · FC SHAKING 내 경기</small></span><b>06:00</b></div></div><p class="hint">불참으로 바꾼 경기나 취소된 경기는 안 들어가요. 캘린더 화면은 그림이야.</p></div>`,
    t: '참석 확정인 경기만 들어감', st: [['tst', '테스트함 · 확정+참석만, 불참·취소면 빠짐'], ['hum', '아이폰·구글에서 실제 구독은 못 해봄']],
