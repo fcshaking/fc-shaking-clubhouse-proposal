@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>FC SHAKING 캘린더 구독 테스트</title>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif;background:#F4F1EA;color:#17171A;line-height:1.55}
+main{max-width:560px;margin:0 auto;padding:24px 18px 40px}
+h1{font-size:22px;margin:0 0 6px} p{margin:0 0 12px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:16px;padding:14px;border-radius:12px;margin:8px 0;border:1.5px solid #E2DED3;background:#fff;color:#17171A;cursor:pointer;width:100%;box-sizing:border-box}
+.y{background:#FFD23F;border-color:#FFD23F} small,.mut{color:#6B675E;font-size:13.5px} ol{padding-left:20px;margin:6px 0} li{margin:4px 0}
+</style></head><body><main>
+<h1>📅 캘린더 구독 테스트</h1>
+<p class="mut">예시 경기 하나만 든 테스트 캘린더야. 클럽하우스 진짜 일정이랑은 상관없어.</p>
+<div class="card"><b>들어있는 것</b><p style="margin:6px 0 0">⚽ [테스트] 친선 vs 예시 FC<br>2027년 1월 2일 (토) 06:00 ~ 08:00 · 우리 구장 (테스트)</p></div>
+<div class="card">
+<a class="btn y" href="webcal://fcshaking.github.io/fc-shaking-clubhouse-proposal/cal-test.ics">애플 캘린더 (아이폰·맥)</a>
+<a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Ffcshaking.github.io%2Ffc-shaking-clubhouse-proposal%2Fcal-test.ics" target="_blank" rel="noopener">구글 캘린더 (PC에서)</a>
+<button class="btn" id="cp" type="button">다른 캘린더 · 링크 복사</button>
+<small id="msg">링크: https://fcshaking.github.io/fc-shaking-clubhouse-proposal/cal-test.ics</small>
+</div>
+<div class="card"><b>봐줄 것</b><ol>
+<li>캘린더에 <b>1/2(토) 06:00</b> 테스트 경기가 보이는지 (시간 맞는지)</li>
+<li>내가 파일을 바꾸면(시간 바꾸기 → 지우기) 아이폰·구글에서 얼마나 빨리 바뀌는지</li>
+<li>다 보면 구독 지우기 (아이폰: 캘린더 → 캘린더 목록에서 이 캘린더 → 구독 취소 / 구글: 다른 캘린더에서 구독 취소)</li>
+</ol></div>
+</main>
+<script>
+document.getElementById('cp').addEventListener('click',function(){var t='https://fcshaking.github.io/fc-shaking-clubhouse-proposal/cal-test.ics';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){document.getElementById('msg').textContent='복사했어! 쓰는 캘린더의 "구독 추가(URL로 추가)"에 붙여넣으면 돼.'},function(){prompt('이 링크를 복사해 줘',t)});});
+</script>
+</body></html>

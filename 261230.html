@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>FC SHAKING 클럽하우스 알림·건의 · 더 빠르게</title>
+<title>FC SHAKING 클럽하우스 알림·캘린더·건의 · 더 빠르게</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -202,15 +202,16 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 <body>
 <header class="top">
 <div class="wrap">
-<h1>클럽하우스 알림·건의 + 더 빠르게</h1>
-<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. 화면은 다 클럽하우스 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드려서, 알림을 실제로 보내는 건 못 해봄). 정할 건 ⑥에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
+<h1>클럽하우스 알림·캘린더·건의 + 더 빠르게</h1>
+<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. 화면은 다 클럽하우스 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드려서, 알림을 실제로 보내는 건 못 해봄). 정할 건 ⑦에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
 <nav class="tabs" aria-label="흐름 고르기">
 <a href="#cancel" data-sc="cancel">① 친선 취소<span class="lg"> 알림</span></a>
 <a href="#confirm" data-sc="confirm">② 친선 확정<span class="lg"> 알림</span></a>
-<a href="#test" data-sc="test">③ 테스트<span class="lg"> 알림</span></a>
-<a href="#fb" data-sc="fb">④ 건의</a>
-<a href="#speed" data-sc="speed">⑤ 더 빠르게</a>
-<a href="#decide" data-sc="decide">⑥ <span class="lg">운영진이 </span>정할 것</a>
+<a href="#cal" data-sc="cal">③ 캘린더</a>
+<a href="#test" data-sc="test">④ 테스트<span class="lg"> 알림</span></a>
+<a href="#fb" data-sc="fb">⑤ 건의</a>
+<a href="#speed" data-sc="speed">⑥ 더 빠르게</a>
+<a href="#decide" data-sc="decide">⑦ <span class="lg">운영진이 </span>정할 것</a>
 </nav>
 </div>
 </header>
@@ -237,7 +238,7 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 </section>
 <section class="decide" id="decideSec">
 <h2>운영진이 정할 것</h2>
-<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 4 빼기). ⑤ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
+<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 4 빼기). ⑥ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
 <table class="stack">
 <thead><tr><th>정할 것</th><th>고를 수 있는 것</th><th>희진 생각</th></tr></thead>
 <tbody>
@@ -247,6 +248,7 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 <tr><td data-l="정할 것"><b>4. 운영진 "경기 확정" → 참석자 알림</b> <a href="#confirm-4">화면</a></td><td data-l="고르기">넣기 / 빼기 · 자동 확정이나 마감 결과 알림은 없음</td><td data-l="희진">넣기 (운영진이 눌러야 확정)</td></tr>
 <tr><td data-l="정할 것"><b>5. 운영진 "🔔 테스트 알림" (나 포함 골라서)</b> <a href="#test-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 문구는 정해진 테스트 문구만 / 직접 써서</td><td data-l="희진">넣기</td></tr>
 <tr><td data-l="정할 것"><b>6. 건의: 운영진 숫자 표시 + 답변 알림</b> <a href="#fb-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 답변 알림은 "답변 오면 알림 받기" 체크한 사람만</td><td data-l="희진">넣기 (새 건의 운영진 알림은 없이 숫자만)</td></tr>
+<tr><td data-l="정할 것"><b>7. 확정된 경기 내 캘린더에 (구독)</b> <a href="#cal">화면</a></td><td data-l="고르기">넣기 / 빼기 · 연결한 사람만 · 카톡 톡캘린더 경기 등록이랑 같이 쓸지 대신할지</td><td data-l="희진">넣기 (참석 확정된 사람만)</td></tr>
 </tbody>
 </table>
 </section>
@@ -270,6 +272,23 @@ const why = (on, etc) => `<div class="lab">취소 이유</div>${seg(['인원 부
 const qcard = (n, mine, tap) => app('일정', `<div class="card"><small>친선 · 1/9 (토) vs ○○FC</small><div class="r" style="gap:6px;flex-wrap:wrap;margin-top:4px"><b>신청 ${n} / 10</b>${n >= 6 ? '<i class="tg ok">최소 6 ✓</i>' : `<i class="tg wait">최소 6까지 ${6 - n}명</i>`}</div><div class="sub">선착순 · 신청 마감 1/7(목) 22:00</div>${mine ? `<div class="pill" style="margin:10px 0 0">✅ 참석 확정! ${n}번째예요</div>` : `<div class="rsvp" style="grid-template-columns:1fr 1fr;margin-top:10px"><button class="btn y${tap ? ' tap' : ''}" data-go>참석</button><button class="btn g">불참</button></div>`}</div>`);
 const tpk = res => app('매니저룸', `<div class="card"><div class="r"><b>📣 푸시 알림 보내기</b><small style="margin-left:auto">운영진만 보여요</small></div><div class="sub" style="margin:6px 0 4px">받을 사람 고르기 (나 포함) · 정해진 테스트 문구만 가요</div><div class="inp" style="margin:4px 0 6px;color:#8A857A">이름 검색</div>${[['나', '기기 2대', 1], ['김○○', '기기 1대', 1], ['이○○', '알림 안 켬', 1], ['박○○', '기기 1대', 0]].map(([n, d, on]) => `<div class="rw"><span><i class="cb${on ? ' on' : ''}">${on ? '✓' : ''}</i>${n}</span><small>${d}</small></div>`).join('')}${res ? '<div class="sub" style="margin:8px 0 0;font-weight:700;color:#17171A">3명 · 기기 3대에 보냈어요 · 알림 켠 기기 없음: 이○○</div>' : ''}<button class="btn y${res ? '' : ' tap'}" data-go style="margin-top:10px">3명에게 테스트 보내기</button></div>`, res ? '테스트 알림을 기기 3대에 보냈어요' : '');
 const S = {
+cal: {
+  hands: '<span>사람 손 → <b>회원</b> (원하면) 한 번 연결</span><span><b>운영진</b> 할 일 없음</span><span>바꿀 곳 → <b>내 기록</b> + 서버 <b>사람마다 캘린더 파일</b></span>',
+  next: 'test',
+  steps: [
+  {who: 'member', act: '(원하면 한 번만) 내 기록 → "📅 내 캘린더에 연결"', k: 'c1',
+   scr: () => app('내 기록', `<div class="card"><b>📅 내 캘린더에 연결</b><div class="sub" style="margin:6px 0 10px">경기 확정된 친선 중 내가 참석인 것만 들어가요. 불참으로 바꾸거나 취소되면 빠져요.</div><button class="btn y tap" data-go>애플 캘린더 (아이폰·맥)</button><div class="rsvp" style="grid-template-columns:1fr 1fr;margin-top:8px"><button class="btn g">구글 캘린더</button><button class="btn g" style="font-size:13px">다른 캘린더 · 링크 복사</button></div><p class="hint" style="padding:0;margin-top:8px">링크는 나만 쓰기 · 남한테 보내면 내 경기 일정이 보여요</p></div>`),
+   t: '회원: 내 캘린더에 연결 (구독)', st: [['tst', '화면 테스트함 · 폰·PC'], ['need', '서버 · 내 전용 링크 + 캘린더 파일']],
+   b: '구독 링크는 표준 형식이라 애플 캘린더, 구글 캘린더, 아웃룩처럼 링크 구독이 되는 캘린더면 다 돼. 한 번 연결하면 끝이고, 싫으면 캘린더에서 구독만 지우면 돼.'},
+  {who: 'auto', act: '확정된 경기 중 내가 참석인 것만 내 캘린더에', k: 'c2',
+   scr: () => `<div class="ext"><div class="eh">내 캘린더 앱</div><div class="card"><small>1월 9일 토요일</small><div class="rw"><span>⚽ 친선 vs ○○FC<br><small>우리 구장 · FC SHAKING 내 경기</small></span><b>06:00</b></div></div><p class="hint">불참으로 바꾼 경기나 취소된 경기는 안 들어가요. 캘린더 화면은 그림이야.</p></div>`,
+   t: '참석 확정인 경기만 들어감', st: [['tst', '테스트함 · 확정+참석만, 불참·취소면 빠짐'], ['hum', '아이폰·구글에서 실제 구독은 못 해봄']],
+   b: '대기였다가 참석으로 올라가면 들어가고, 불참으로 바꾸거나 경기가 취소되면 빠져. 구글 캘린더는 반나절~하루 늦게 바뀔 수 있어.'},
+  {who: 'auto', act: '한눈에: 만들 것', k: 'c3',
+   scr: () => app('정리', `<div class="card"><small>화면</small><div class="h">내 기록에 카드 하나</div><div class="sub">애플 캘린더 · 구글 캘린더 · 다른 캘린더(링크 복사)</div></div><div class="card"><small>서버</small><div class="h">사람마다 캘린더 파일</div><div class="sub">내 전용 구독 링크 · 받으러 올 때마다 그때 명단으로 새로 만듦 (확정+참석인 경기만)</div></div>`),
+   t: '만들 것', st: [['tst', '화면·파일 내용 테스트함'], ['hum', '희진 폰으로 실제 구독 테스트 중']],
+   b: '구독은 내가 고른 사람만 하는 거라 따로 허락받을 필요 없어. 지금은 친선 확정 경기만 넣지만, 나중에 정기 훈련 참석한 날도 넣을 수 있어.'}
+  ]},
 test: {
   hands: '<span>사람 손 → <b>운영진</b> 받을 사람 고르기</span><span><b>받는 사람</b> 알림 왔는지 확인</span><span>바꿀 곳 → <b>매니저룸 푸시 칸</b> + 서버 <b>고른 사람한테만 보내기</b></span>',
   next: 'fb',
@@ -320,7 +339,7 @@ speed: {
   ]},
 confirm: {
   hands: '<span>사람 손 → <b>회원</b> 참석 누르기 (지금처럼)</span><span><b>운영진</b> 상대팀이랑 얘기하고 확정 누르기</span><span>바꿀 곳 → <b>신청 카드</b> + 서버 <b>운영진·참석자에게 보내기</b></span>',
-  next: 'test',
+  next: 'cal',
   steps: [
   {who: 'member', act: '친선 신청 카드: 지금은 최소 인원 표시만', k: 'q1',
    scr: () => qcard(5, false, true),
@@ -424,7 +443,7 @@ function render() {
   $('dots').innerHTML = F.steps.map((_, k) => `<button data-k="${k}" aria-label="${k + 1}단계"${k === i ? ' aria-current="step"' : ''}><i></i></button>`).join('');
   $('prev').disabled = i === 0;
   const last = i === n - 1;
-  $('next').textContent = last ? (F.next === 'decide' ? (MQ.matches ? '정할 것 →' : '정할 것 보기 →') : (MQ.matches ? '다음 흐름 →' : `다음 흐름: ${({cancel: '① 친선 취소 알림', confirm: '② 친선 확정 알림', test: '③ 테스트 알림', fb: '④ 건의', speed: '⑤ 더 빠르게'})[F.next]} →`)) : '다음 →';
+  $('next').textContent = last ? (F.next === 'decide' ? (MQ.matches ? '정할 것 →' : '정할 것 보기 →') : (MQ.matches ? '다음 흐름 →' : `다음 흐름: ${({cancel: '① 친선 취소 알림', confirm: '② 친선 확정 알림', cal: '③ 캘린더', test: '④ 테스트 알림', fb: '⑤ 건의', speed: '⑥ 더 빠르게'})[F.next]} →`)) : '다음 →';
   fitScr();
   try { window.claude?.hot?.snapshot?.(() => ({sc, i})); } catch (e) {}
 }
@@ -440,7 +459,7 @@ function setSc(name, k) {
   render();
 }
 function fromHash() {
-  const m = location.hash.slice(1).match(/^(speed|confirm|test|fb|cancel|decide)(?:-(\d+))?$/);
+  const m = location.hash.slice(1).match(/^(speed|confirm|cal|test|fb|cancel|decide)(?:-(\d+))?$/);
   if (!m) return setSc('cancel', 0);
   const k = m[2] ? Math.min(+m[2] - 1, (S[m[1]]?.steps.length || 1) - 1) : 0;
   sc = m[1]; i = k; lastK = ''; lastWho = ''; render();
