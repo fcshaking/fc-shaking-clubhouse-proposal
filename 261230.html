@@ -203,7 +203,7 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 <header class="top">
 <div class="wrap">
 <h1>클럽하우스 알림·건의 + 더 빠르게</h1>
-<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. ①③④⑤는 클럽하우스 화면 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드림). ②는 운영진이 고르면 테스트할 거고, 정할 건 ⑥에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
+<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. 화면은 다 클럽하우스 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드려서, 알림을 실제로 보내는 건 못 해봄). 정할 건 ⑥에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
 <nav class="tabs" aria-label="흐름 고르기">
 <a href="#cancel" data-sc="cancel">① 친선 취소<span class="lg"> 알림</span></a>
 <a href="#confirm" data-sc="confirm">② 친선 확정<span class="lg"> 알림</span></a>
@@ -237,17 +237,16 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 </section>
 <section class="decide" id="decideSec">
 <h2>운영진이 정할 것</h2>
-<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 5ㄴ). ⑤ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
+<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 4 빼기). ⑤ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
 <table class="stack">
 <thead><tr><th>정할 것</th><th>고를 수 있는 것</th><th>희진 생각</th></tr></thead>
 <tbody>
 <tr><td data-l="정할 것"><b>1. 친선 취소 이유 + 신청자 알림</b> <a href="#cancel-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 이유는 인원 부족 / 상대측 취소 / 기타(직접 입력) · 알림은 참석+대기만</td><td data-l="희진">넣기</td></tr>
 <tr><td data-l="정할 것"><b>2. 취소된 일정</b> <a href="#cancel-6">화면</a></td><td data-l="고르기">ㄱ. 기본 숨김 + "취소된 일정도 보기" 체크 / ㄴ. 취소된 일정만 따로 모아보기</td><td data-l="희진">ㄱ</td></tr>
-<tr><td data-l="정할 것"><b>3. 최소 인원 차면 운영진 알림</b> <a href="#confirm-3">화면</a></td><td data-l="고르기">보내기 / 안 보내기</td><td data-l="희진"></td></tr>
-<tr><td data-l="정할 것"><b>4. 마감 때 성사·미달 → 운영진 알림</b> <a href="#confirm-4">화면</a></td><td data-l="고르기">보내기 / 안 보내기</td><td data-l="희진"></td></tr>
-<tr><td data-l="정할 것"><b>5. 확정되면 참석자 알림</b> <a href="#confirm-6">화면</a></td><td data-l="고르기">ㄱ. 마감 때 최소 인원 넘으면 자동 / ㄴ. 운영진이 "확정" 눌러야 감 / ㄷ. 안 보내기</td><td data-l="희진">보내면 좋겠어 (ㄱ·ㄴ은 같이 정해)</td></tr>
-<tr><td data-l="정할 것"><b>6. 운영진 "🔔 테스트 알림" (나 포함 골라서)</b> <a href="#test-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 문구는 정해진 테스트 문구만 / 직접 써서</td><td data-l="희진">넣기</td></tr>
-<tr><td data-l="정할 것"><b>7. 건의: 운영진 숫자 표시 + 답변 알림</b> <a href="#fb-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 답변 알림은 "답변 오면 알림 받기" 체크한 사람만</td><td data-l="희진">넣기 (새 건의 운영진 알림은 없이 숫자만)</td></tr>
+<tr><td data-l="정할 것"><b>3. 최소 인원 차면 운영진 알림</b> <a href="#confirm-3">화면</a></td><td data-l="고르기">넣기 / 빼기</td><td data-l="희진">넣기 (받고 상대팀이랑 확정 얘기)</td></tr>
+<tr><td data-l="정할 것"><b>4. 운영진 "경기 확정" → 참석자 알림</b> <a href="#confirm-4">화면</a></td><td data-l="고르기">넣기 / 빼기 · 자동 확정이나 마감 결과 알림은 없음</td><td data-l="희진">넣기 (운영진이 눌러야 확정)</td></tr>
+<tr><td data-l="정할 것"><b>5. 운영진 "🔔 테스트 알림" (나 포함 골라서)</b> <a href="#test-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 문구는 정해진 테스트 문구만 / 직접 써서</td><td data-l="희진">넣기</td></tr>
+<tr><td data-l="정할 것"><b>6. 건의: 운영진 숫자 표시 + 답변 알림</b> <a href="#fb-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 답변 알림은 "답변 오면 알림 받기" 체크한 사람만</td><td data-l="희진">넣기 (새 건의 운영진 알림은 없이 숫자만)</td></tr>
 </tbody>
 </table>
 </section>
@@ -320,7 +319,7 @@ speed: {
    b: '지금은 열 때마다 앱 1.4MB를 새로 받고 서버 확인 두 번을 기다려서 느려. 먼저 작고 효과 큰 것: 저장해둔 화면 먼저 띄우기(시작 부분만 바꾸면 됨), 엠블럼 원본 1MB → 512px, "저장 중" 표시(공통 저장 부분 한 곳만 고치면 참석/불참 같은 버튼 대부분에 뜨고, 회비·원데이 카드처럼 따로 만든 건 한 줄씩 더). 시간 날 때: 화면 코드를 Netlify로 옮기기(새 버전은 자동으로 바뀌는 것까지 확인, 서버가 doPost 받게 고치는 건 테스트 못 함).'}
   ]},
 confirm: {
-  hands: '<span>사람 손 → <b>회원</b> 참석 누르기 (지금처럼)</span><span><b>운영진</b> 알림 받고 판단</span><span>바꿀 곳 → 서버 <b>자동 시계</b> (+ 고르면 확정 버튼)</span>',
+  hands: '<span>사람 손 → <b>회원</b> 참석 누르기 (지금처럼)</span><span><b>운영진</b> 상대팀이랑 얘기하고 확정 누르기</span><span>바꿀 곳 → <b>신청 카드</b> + 서버 <b>운영진·참석자에게 보내기</b></span>',
   next: 'test',
   steps: [
   {who: 'member', act: '친선 신청 카드: 지금은 최소 인원 표시만', k: 'q1',
@@ -332,32 +331,25 @@ confirm: {
    t: '6번째 신청 → 최소 인원 참', st: ['have', '이미 있음'],
    b: '여기까지는 지금도 돼.'},
   {who: 'auto', act: '최소 인원 차는 순간, 운영진한테만 알림', k: 'q3',
-   scr: () => lock('1월 5일 화요일', '✅ 1/9 친선 최소 6명 찼어', '지금 6/10 · 상대팀에 미리 연락해도 돼'),
-   t: '최소 인원 차면 운영진 알림', st: [['need', '서버 · 신청 받을 때 체크'], ['hum', '운영진이 정할 것']],
-   b: '한 번만 가. 중간에 누가 빠져서 다시 모자라면 마감 때 알림(다음 장)으로 알 수 있어.',
-   d: ['최소 인원 알림', ['운영진에게 보내기', '안 보내기']]},
-  {who: 'auto', act: '신청 마감 시간, 운영진한테 결과 알림', k: 'q4',
-   scr: () => lock('1월 7일 목요일', '📋 1/9 친선 마감 · 성사', '8/10명 확정 · 대기 0명'),
-   t: '마감 때 결과: 성사', st: [['need', '서버 · 자동 시계에 추가'], ['hum', '운영진이 정할 것']],
-   b: '마감 10시간 전 무응답 알림을 보내는 자동 시계가 이미 있어서, 거기에 "마감 때 한 번"을 붙이면 돼.'},
-  {who: 'auto', act: '최소 인원 못 채웠으면 미달 알림', k: 'q5',
-   scr: () => lock('1월 7일 목요일', '⚠️ 1/9 친선 마감 · 미달', '4/6명 · 용병 구할지 취소할지 정해줘'),
-   t: '마감 때 결과: 미달', st: ['need', '서버 · 같은 곳'],
-   b: '취소하기로 하면 ① 흐름(취소 이유 + 신청자 알림)으로 이어져.',
-   d: ['마감 결과 알림', ['운영진에게 보내기', '안 보내기']]},
-  {who: 'auto', act: '성사되면 참석자한테도 확정 알림', k: 'q6',
-   scr: () => lock('1월 7일 목요일', '⚽ 1/9 친선 vs ○○FC 확정!', '06:00 우리 구장 · 8명 확정 · 자세한 건 클럽하우스에서'),
-   t: '참석자에게 확정 알림', st: [['need', '서버 · 참석 명단에게만'], ['hum', '희진: 있으면 좋겠어']],
-   b: '참석 확정된 사람한테만 가. 대기는 지금처럼 자리 나면 따로 알림이 가.',
-   d: ['참석자 확정 알림', ['마감 때 최소 인원 넘으면 자동 (이 화면)', '운영진이 "확정" 눌러야 감 (다음 장)', '안 보내기']]},
-  {who: 'staff', act: '(이 방법 고르면) 운영진이 신청 카드에서 "경기 확정" 누르기', k: 'q7',
-   scr: () => app('일정', `<div class="card"><small>친선 · 1/9 (토) vs ○○FC</small><div class="r" style="gap:6px;flex-wrap:wrap;margin-top:4px"><b>신청 8 / 10</b><i class="tg ok">최소 6 ✓</i></div><div class="sub">신청 마감됐어요</div><div class="dec" style="margin-top:10px;background:#F4F1EA"><small style="display:block;margin-bottom:6px">운영진만 보여요 · 확정 8 · 대기 0 · 불참 3 · 응답 없음 5</small><button class="btn y tap" data-go>✅ 경기 확정 · 참석자 8명에게 알림</button></div></div>`),
-   t: '운영진이 직접 확정하는 방법', st: ['need', '화면 + 서버 · 이 방법 고를 때만'],
-   b: '용병 구하는 중이거나 구장 확인이 남았을 때처럼, 운영진이 확인하고 보내고 싶으면 이쪽.'},
-  {who: 'auto', act: '한눈에: 만들 것', k: 'q8',
-   scr: () => app('정리', `<div class="card"><small>서버</small><div class="h">자동 시계에 붙이기</div><div class="sub">최소 인원 찼을 때 · 마감 때 성사/미달 → 운영진 / 확정 → 참석자 (회원별 보내기는 이미 있음)</div></div><div class="card"><small>화면</small><div class="h">운영진 확정 버튼</div><div class="sub">참석자 확정 알림을 "운영진이 눌러서"로 고를 때만</div></div>`),
-   t: '만들 것 (운영진이 고른 것만)', st: ['hum', '아직 테스트 안 함'],
-   b: '② 흐름은 아직 테스트 복사본에서 안 돌려봤어. 운영진이 필요하다고 고른 것만 돌려보고 넘길게.'}
+   scr: () => lock('1월 5일 화요일', '✅ 1/9 친선 최소 6명 찼어', '지금 6/10 · 상대팀이랑 확정 얘기해 줘'),
+   t: '최소 인원 차면 운영진 알림', st: [['need', '서버 · 신청 받을 때 체크'], ['hum', '희진: 필요해']],
+   b: '이 알림 받고 운영진이 상대팀이랑 확정 얘기하면 돼. 한 번만 가.'},
+  {who: 'staff', act: '상대팀이랑 정해지면 신청 카드에서 "경기 확정" 누르기', k: 'q4',
+   scr: () => app('일정', `<div class="card"><small>친선 · 1/9 (토) vs ○○FC</small><div class="r" style="gap:6px;flex-wrap:wrap;margin-top:4px"><b>신청 7 / 10</b><i class="tg ok">최소 6 ✓</i></div><div class="sub">선착순 · 신청 마감 1/7(목) 22:00</div><div class="dec" style="margin-top:10px;background:#F4F1EA"><small style="display:block;margin-bottom:6px">운영진만 보여요 · 확정 7 · 대기 0 · 불참 1 · 응답 없음 4</small><button class="btn y tap" data-go>✅ 경기 확정 · 참석자 7명에게 알림</button></div></div>`),
+   t: '운영진이 눌러야 확정', st: [['tst', '테스트함 · 폰·PC · 운영진만 보임'], ['need', '서버 · 확정 저장 + 참석자에게 보내기']],
+   b: '누르면 "7명으로 경기를 확정할까요?" 한 번 더 물어봐. 최소 인원보다 적으면 그것도 같이 알려줘. 자동으로 확정되는 건 없어.'},
+  {who: 'auto', act: '참석자한테만 확정 알림', k: 'q5',
+   scr: () => lock('1월 6일 수요일', '⚽ 1/9 친선 vs ○○FC 확정!', '06:00 우리 구장 · 7명 확정 · 자세한 건 클럽하우스에서'),
+   t: '참석자에게 확정 알림', st: [['need', '서버 · 참석 명단에게만 · 테스트 못 함'], ['hum', '희진: 있으면 좋겠어']],
+   b: '참석 확정된 사람한테만 가. 대기는 지금처럼 자리 나면 따로 알림이 가.'},
+  {who: 'member', act: '신청 카드에도 "경기 확정"이 보임', k: 'q6',
+   scr: () => app('일정', `<div class="card"><small>친선 · 1/9 (토) vs ○○FC</small><div class="r" style="gap:6px;flex-wrap:wrap;margin-top:4px"><b>신청 7 / 10</b><i class="tg ok" style="margin-left:0">최소 6 ✓</i><i class="tg ok">✅ 경기 확정</i></div><div class="sub">선착순 · 신청 마감 1/7(목) 22:00</div><div class="pill" style="margin:10px 0 0">⚽ 경기 확정! 참석 7번째예요</div></div>`),
+   t: '회원 화면: 경기 확정 표시', st: ['tst', '테스트함 · 폰·PC'],
+   b: '지금 "✅ 참석 확정!"은 내 자리가 잡혔다는 뜻이라, 경기까지 확정되면 "⚽ 경기 확정!"으로 바뀌게 했어.'},
+  {who: 'auto', act: '한눈에: 만들 것', k: 'q7',
+   scr: () => app('정리', `<div class="card"><small>화면</small><div class="h">신청 카드</div><div class="sub">운영진 칸에 "경기 확정" 버튼 · 확정되면 모두에게 "✅ 경기 확정"</div></div><div class="card"><small>서버</small><div class="h">알림 두 개</div><div class="sub">최소 인원 찼을 때 → 운영진 (한 번) · 확정 누르면 → 참석자 (회원별 보내기는 이미 있음)</div></div>`),
+   t: '만들 것', st: [['tst', '화면 테스트함'], ['need', '서버는 테스트 못 함']],
+   b: '마감 때 알림은 따로 안 만들어. 그때쯤이면 확정은 이미 정해졌을 거고, 마감 10시간 전 무응답 알림은 원래 있어.'}
   ]},
 cancel: {
   hands: '<span>사람 손 → <b>운영진</b> 취소 + 이유 고르기</span><span><b>회원</b> 알림 받기</span><span>바꿀 곳 → <b>일정 고치기 화면</b> + 서버 <b>신청자에게 보내기</b></span>',
