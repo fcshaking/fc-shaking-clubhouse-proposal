@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>FC SHAKING 클럽하우스 친선 알림 · 더 빠르게</title>
+<title>FC SHAKING 클럽하우스 알림·건의 · 더 빠르게</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -195,19 +195,22 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 .dim{opacity:.45}
 .decide p.tx{margin:0 0 8px;font-size:16px}
 .decide ul.tx{margin:0 0 8px;padding-left:20px;font-size:15.5px}
+.cb{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;margin-right:8px;box-shadow:inset 0 0 0 1.5px #C9C4B7;font-style:normal;font-size:12px;vertical-align:-3px}.cb.on{background:#D6336C;color:#fff;box-shadow:none}
 .decide td a{font-size:13px;font-weight:600;color:light-dark(#1F4FB8,#A9C3FF);margin-left:4px;white-space:nowrap}
 </style>
 </head>
 <body>
 <header class="top">
 <div class="wrap">
-<h1>클럽하우스 친선 알림 + 더 빠르게</h1>
-<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. ①③은 클럽하우스 화면 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드림). ②는 운영진이 고르면 테스트할 거고, 정할 건 ④에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
+<h1>클럽하우스 알림·건의 + 더 빠르게</h1>
+<p class="lede">승아 언니랑 운영진 보라고 만든 예시야. ①③④⑤는 클럽하우스 화면 코드 복사본으로 직접 테스트해 봤어 (진짜 서버는 안 건드림). ②는 운영진이 고르면 테스트할 거고, 정할 건 ⑥에 모아뒀어. 가만히 두면 알아서 넘어가고, 폰 화면이나 다음 누르면 한 장씩 넘어가. 이름·숫자는 다 예시야.</p>
 <nav class="tabs" aria-label="흐름 고르기">
 <a href="#cancel" data-sc="cancel">① 친선 취소<span class="lg"> 알림</span></a>
 <a href="#confirm" data-sc="confirm">② 친선 확정<span class="lg"> 알림</span></a>
-<a href="#speed" data-sc="speed">③ 더 빠르게</a>
-<a href="#decide" data-sc="decide">④ <span class="lg">운영진이 </span>정할 것</a>
+<a href="#test" data-sc="test">③ 테스트<span class="lg"> 알림</span></a>
+<a href="#fb" data-sc="fb">④ 건의</a>
+<a href="#speed" data-sc="speed">⑤ 더 빠르게</a>
+<a href="#decide" data-sc="decide">⑥ <span class="lg">운영진이 </span>정할 것</a>
 </nav>
 </div>
 </header>
@@ -234,7 +237,7 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 </section>
 <section class="decide" id="decideSec">
 <h2>운영진이 정할 것</h2>
-<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 5ㄴ). ③ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
+<p class="tx">번호랑 고른 것만 단톡에 남겨줘 (예: 1 좋아, 2ㄱ, 5ㄴ). ⑤ 더 빠르게는 회원·운영진이 할 일이 없어서 여기엔 없어.</p>
 <table class="stack">
 <thead><tr><th>정할 것</th><th>고를 수 있는 것</th><th>희진 생각</th></tr></thead>
 <tbody>
@@ -243,7 +246,8 @@ body:not(.dmode) .flow{flex:1;min-height:0;display:flex;flex-direction:column}
 <tr><td data-l="정할 것"><b>3. 최소 인원 차면 운영진 알림</b> <a href="#confirm-3">화면</a></td><td data-l="고르기">보내기 / 안 보내기</td><td data-l="희진"></td></tr>
 <tr><td data-l="정할 것"><b>4. 마감 때 성사·미달 → 운영진 알림</b> <a href="#confirm-4">화면</a></td><td data-l="고르기">보내기 / 안 보내기</td><td data-l="희진"></td></tr>
 <tr><td data-l="정할 것"><b>5. 확정되면 참석자 알림</b> <a href="#confirm-6">화면</a></td><td data-l="고르기">ㄱ. 마감 때 최소 인원 넘으면 자동 / ㄴ. 운영진이 "확정" 눌러야 감 / ㄷ. 안 보내기</td><td data-l="희진">보내면 좋겠어 (ㄱ·ㄴ은 같이 정해)</td></tr>
-<tr><td data-l="정할 것"><b>6. 운영진 "🔔 나한테 테스트" 알림</b> <a href="#cancel-8">화면</a></td><td data-l="고르기">넣기 / 빼기 · 내 폰·PC에만 가는 확인용 (PC에서 누르고 워치 확인)</td><td data-l="희진">넣기</td></tr>
+<tr><td data-l="정할 것"><b>6. 운영진 "🔔 테스트 알림" (나 포함 골라서)</b> <a href="#test-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 문구는 정해진 테스트 문구만 / 직접 써서</td><td data-l="희진">넣기</td></tr>
+<tr><td data-l="정할 것"><b>7. 건의: 운영진 숫자 표시 + 답변 알림</b> <a href="#fb-2">화면</a></td><td data-l="고르기">넣기 / 빼기 · 답변 알림은 "답변 오면 알림 받기" 체크한 사람만</td><td data-l="희진">넣기 (새 건의 운영진 알림은 없이 숫자만)</td></tr>
 </tbody>
 </table>
 </section>
@@ -265,7 +269,47 @@ const form = (status, tapStatus, inner) => app('운영진 · 일정 고치기', 
 const why = (on, etc) => `<div class="lab">취소 이유</div>${seg(['인원 부족', '상대측 취소', '기타'], on)}${etc ? `<div class="inp">${etc}</div>` : ''}<label class="ck"><i>✓</i>신청한 사람에게 알림 보내기 (대기 포함)</label>`;
 
 const qcard = (n, mine, tap) => app('일정', `<div class="card"><small>친선 · 1/9 (토) vs ○○FC</small><div class="r" style="gap:6px;flex-wrap:wrap;margin-top:4px"><b>신청 ${n} / 10</b>${n >= 6 ? '<i class="tg ok">최소 6 ✓</i>' : `<i class="tg wait">최소 6까지 ${6 - n}명</i>`}</div><div class="sub">선착순 · 신청 마감 1/7(목) 22:00</div>${mine ? `<div class="pill" style="margin:10px 0 0">✅ 참석 확정! ${n}번째예요</div>` : `<div class="rsvp" style="grid-template-columns:1fr 1fr;margin-top:10px"><button class="btn y${tap ? ' tap' : ''}" data-go>참석</button><button class="btn g">불참</button></div>`}</div>`);
+const tpk = res => app('매니저룸', `<div class="card"><div class="r"><b>📣 푸시 알림 보내기</b><small style="margin-left:auto">운영진만 보여요</small></div><div class="sub" style="margin:6px 0 4px">받을 사람 고르기 (나 포함) · 정해진 테스트 문구만 가요</div><div class="inp" style="margin:4px 0 6px;color:#8A857A">이름 검색</div>${[['나', '기기 2대', 1], ['김○○', '기기 1대', 1], ['이○○', '알림 안 켬', 1], ['박○○', '기기 1대', 0]].map(([n, d, on]) => `<div class="rw"><span><i class="cb${on ? ' on' : ''}">${on ? '✓' : ''}</i>${n}</span><small>${d}</small></div>`).join('')}${res ? '<div class="sub" style="margin:8px 0 0;font-weight:700;color:#17171A">3명 · 기기 3대에 보냈어요 · 알림 켠 기기 없음: 이○○</div>' : ''}<button class="btn y${res ? '' : ' tap'}" data-go style="margin-top:10px">3명에게 테스트 보내기</button></div>`, res ? '테스트 알림을 기기 3대에 보냈어요' : '');
 const S = {
+test: {
+  hands: '<span>사람 손 → <b>운영진</b> 받을 사람 고르기</span><span><b>받는 사람</b> 알림 왔는지 확인</span><span>바꿀 곳 → <b>매니저룸 푸시 칸</b> + 서버 <b>고른 사람한테만 보내기</b></span>',
+  next: 'fb',
+  steps: [
+  {who: 'staff', act: '매니저룸 푸시 칸에서 "🔔 테스트 알림" 누르기', k: 'p1',
+   scr: () => app('매니저룸', `<div class="card"><div class="r"><b>📣 푸시 알림 보내기</b><small style="margin-left:auto">운영진만 보여요</small></div><div class="inp" style="margin:10px 0 8px;color:#8A857A">제목 (예: 이번 주 훈련 장소 변경)</div><div class="rsvp" style="grid-template-columns:1fr 1fr"><button class="btn" style="background:#D6336C;color:#fff">알림 보내기</button><button class="btn g tap" data-go style="white-space:nowrap;font-size:14px;padding:12px 6px">🔔 테스트 알림</button></div></div>`),
+   t: '운영진: 테스트 알림', st: ['tst', '화면 테스트함 · 폰·PC · 운영진만 보임'],
+   b: '지금 푸시 칸은 모두에게만 보낼 수 있어서 확인용으로 못 써. "알림이 안 와요" 하는 회원이 있을 때나, 내 폰·워치에 오는지 볼 때 쓰는 버튼이야. 친선이랑은 상관없어.'},
+  {who: 'staff', act: '받을 사람 고르기 (나는 처음부터 체크돼 있음)', k: 'p2',
+   scr: () => tpk(false),
+   t: '나 포함 골라서 보내기', st: [['tst', '테스트함 · 폰·PC'], ['need', '서버 · 고른 사람한테만 + 사람별 기기 수']],
+   b: '이름 옆에 알림 켠 기기 수가 보여서, 알림을 아예 안 켠 사람도 바로 알 수 있어. 이름 검색도 돼.',
+   d: ['테스트 문구', ['정해진 문구만 (개인 메시지처럼 못 쓰게)', '직접 써서 보내기']]},
+  {who: 'auto', act: '보낸 결과가 바로 보임', k: 'p3',
+   scr: () => tpk(true),
+   t: '결과: 누가 못 받는지까지', st: ['tst', '테스트함 · 폰·PC'],
+   b: '알림 켠 기기가 없는 사람은 홈 화면에 추가하고 알림 켜는 걸 도와주면 돼. 서버는 이미 회원 한 명한테만 보내는 기능이 있어서(회비 마감 전날 알림) 그걸 여러 명으로 쓰면 돼.'}
+  ]},
+fb: {
+  hands: '<span>사람 손 → <b>회원</b> 의견 쓰기 + 알림 받을지 체크</span><span><b>운영진</b> 숫자 보고 답변</span><span>바꿀 곳 → <b>건의 화면·메뉴</b> + 서버 <b>고른 사람한테 보내기</b></span>',
+  next: 'speed',
+  steps: [
+  {who: 'member', act: '클럽 운영 → 건의에 의견 쓰고 "답변 오면 알림 받기" 체크', k: 'b1',
+   scr: () => app('클럽 운영 · 건의', `<div class="seg" style="margin:0 0 8px"><span>투표</span><span>공지</span><span class="on">건의</span></div><div class="card"><div class="inp" style="min-height:64px;color:#17171A">클럽하우스 처음 열 때 너무 느려요</div><label class="ck"><i>✓</i>답변 오면 알림 받기</label><button class="btn y tap" data-go>보내기</button></div><p class="hint">남긴 사람과 운영진만 볼 수 있어요.</p>`),
+   t: '회원: 의견 남기면서 알림 받을지 고르기', st: [['have', '건의 탭은 이미 있음'], ['tst', '체크칸 테스트함 · 폰·PC']],
+   b: '건의 탭은 이미 있어(남긴 사람이랑 운영진만 봄). 여기에 체크칸 하나만 더 넣는 거야. 체크한 사람만 답변 알림을 받아.'},
+  {who: 'staff', act: '운영진은 메뉴랑 건의 탭에 숫자로 보임', k: 'b2',
+   scr: () => app('전체 메뉴', `<div class="card"><div class="rw"><span>내 기록</span><b>›</b></div><div class="rw"><span>클럽 운영 <i class="tg" style="background:#D6336C;color:#fff">건의 2</i></span><b>›</b></div><div class="rw"><span>운영 관리</span><b>›</b></div></div><div class="seg" style="margin:4px 0 0"><span>투표</span><span>공지</span><span class="on">건의 <b style="color:#D6336C">2</b></span></div>`),
+   t: '운영진: 새 건의는 숫자로', st: [['tst', '테스트함 · 폰·PC'], ['fix', '조금 고치면 됨 · 화면만']],
+   b: '새 건의가 와도 운영진한테 알림은 안 보내고, 아직 확인 중인 건의 수만 보여줘. 폰은 나 → 전체 메뉴, PC는 왼쪽 메뉴, 그리고 건의 탭에.'},
+  {who: 'staff', act: '답변 쓰고 "반영으로 표시"', k: 'b3',
+   scr: () => app('클럽 운영 · 건의', `<div class="card"><div class="sub" style="color:#17171A">클럽하우스 처음 열 때 너무 느려요</div><small>김○○ · 12/30 · 🔔 답변 알림 받음</small></div><div class="card"><small>답변</small><div class="inp" style="color:#17171A;margin:6px 0 8px">다음 달에 고칠게요!</div><button class="btn y tap" data-go>반영으로 표시</button></div>`),
+   t: '운영진: 답변 달기', st: ['have', '이미 있음'],
+   b: '답변 쓰고 반영으로 표시하는 건 지금도 돼. 누가 답변 알림을 받는지는 목록에 "🔔 답변 알림 받음"으로 보여.'},
+  {who: 'auto', act: '체크한 사람한테만 답변 알림', k: 'b4',
+   scr: () => lock('12월 31일 목요일', '💬 남긴 건의에 답변이 왔어', '다음 달에 고칠게요! · 클럽 운영 → 건의에서 볼 수 있어요.'),
+   t: '체크한 사람한테만 답변 알림', st: [['tst', '테스트함 · 체크 안 한 사람한텐 안 감'], ['need', '서버 · 고른 사람한테 보내기 (테스트 알림이랑 같은 것)']],
+   b: '답변 앞부분이 알림에 보여. 체크 안 한 사람은 지금처럼 건의 탭에서 반영 표시랑 답변을 보면 돼.'}
+  ]},
 speed: {
   hands: '<span>바꿀 곳 → <b>앱 시작 부분</b> · <b>엠블럼 사진</b> · <b>공통 저장 부분</b> · (시간 나면) <b>Netlify로 옮기기</b></span><span><b>회원·운영진</b> 할 일 없음</span>',
   next: 'decide', still: true,
@@ -277,7 +321,7 @@ speed: {
   ]},
 confirm: {
   hands: '<span>사람 손 → <b>회원</b> 참석 누르기 (지금처럼)</span><span><b>운영진</b> 알림 받고 판단</span><span>바꿀 곳 → 서버 <b>자동 시계</b> (+ 고르면 확정 버튼)</span>',
-  next: 'speed',
+  next: 'test',
   steps: [
   {who: 'member', act: '친선 신청 카드: 지금은 최소 인원 표시만', k: 'q1',
    scr: () => qcard(5, false, true),
@@ -348,16 +392,8 @@ cancel: {
    scr: () => app('일정', `<div class="seg" style="margin:0"><span>달력</span><span class="on">다가오는 일정</span><span>지난 일정</span></div><label class="ck"><i>✓</i>취소된 일정도 보기 (1)</label><div class="card"><small>1월</small><div class="rw dim"><span>1/9 (토) 친선 vs ○○FC<br><i class="tg" style="background:#FDE3E1;color:#A61B1B;white-space:nowrap">취소 · 상대측 취소</i></span><b>06:00</b></div><div class="rw"><span>1/9 (토) 정기 훈련</span><b>06:00</b></div><div class="rw"><span>1/16 (토) 정기 훈련</span><b>06:00</b></div></div>`),
    t: '체크하면 다시 보여', st: ['tst', '테스트함 · 새로고침해도 체크 기억'],
    b: '체크는 각자 폰·PC에 기억돼. 목록에도 이유가 같이 보여.'},
-  {who: 'staff', act: 'PC 매니저룸에서 "🔔 나한테 테스트" 누르기', k: 't1',
-   scr: () => app('매니저룸', `<div class="card"><div class="r"><b>📣 푸시 알림 보내기</b><small style="margin-left:auto">운영진만 보여요</small></div><div class="inp" style="margin:10px 0 8px;color:#8A857A">제목 (예: 이번 주 훈련 장소 변경)</div><div class="rsvp" style="grid-template-columns:1fr 1fr"><button class="btn" style="background:#D6336C;color:#fff">알림 보내기</button><button class="btn g tap" data-go style="white-space:nowrap;font-size:14px;padding:12px 6px">🔔 나한테 테스트</button></div><p class="hint" style="padding:0">나한테 테스트는 내 기기(폰·PC)에만 가요 · 폰 잠그고 워치로 오는지 볼 때 좋아요</p></div>`),
-   t: '운영진: 나한테만 테스트 알림', st: [['tst', '화면 테스트함 · 운영진만 보임'], ['need', '서버에 "나한테만 보내기" 추가 · 테스트 못 함']],
-   b: '지금 푸시 칸은 모두에게만 보낼 수 있어서 알림 확인용으로 못 써. 서버는 이미 회원 한 명한테만 보내는 기능이 있어서(회비 마감 전날 알림) 그걸 쓰면 돼.'},
-  {who: 'auto', act: '내 폰·PC에만 정해진 테스트 문구가 옴', k: 't2',
-   scr: () => lock('12월 30일 수요일', '🔔 테스트 알림', '이 알림이 보이면 이 기기는 잘 연결된 거야. 워치에도 왔는지 봐줘!'),
-   t: 'PC에서 누르고, 폰 잠근 채로 워치 확인', st: ['hum', '워치는 직접 확인'],
-   b: '문구는 정해진 테스트 문구라 다른 회원한테는 안 가. 아이폰은 홈 화면에 추가하고 알림을 켠 기기만 받아. 워치는 폰이 잠겨 있고 워치를 찬 상태일 때 넘어가.'},
   {who: 'auto', act: '한눈에: 언니가 만들 것', k: 'f6',
-   scr: () => app('정리', `<div class="card"><small>화면</small><div class="h" style="margin-bottom:4px">세 군데</div><div class="sub">일정 고치기: 취소 → 이유 고르기(인원 부족/상대측 취소/기타+입력) · 알림 체크 · 이유 저장 / 일정 목록: 취소는 기본 숨김 + 보기 체크 / 매니저룸: 🔔 나한테 테스트</div></div><div class="card"><small>서버</small><div class="h" style="margin-bottom:4px">골라서 보내기</div><div class="sub">이 일정 참석 + 대기 명단에게만 푸시 · 나한테만 보내기 (둘 다 회원별 보내기는 이미 있음)</div></div>`),
+   scr: () => app('정리', `<div class="card"><small>화면</small><div class="h" style="margin-bottom:4px">두 군데</div><div class="sub">일정 고치기: 취소 → 이유 고르기(인원 부족/상대측 취소/기타+입력) · 알림 체크 · 이유 저장 / 일정 목록: 취소는 기본 숨김 + 보기 체크</div></div><div class="card"><small>서버</small><div class="h" style="margin-bottom:4px">신청자에게 보내기</div><div class="sub">이 일정 참석 + 대기 명단에게만 푸시 (회원별 보내기는 이미 있음)</div></div>`),
    t: '만들 것 두 가지', st: ['hum', '언니 편할 때'],
    b: '화면 쪽은 테스트 복사본에서 폰·PC 둘 다 돌려봤어. 서버 쪽만 언니가 확인해줘.'}
   ]}
@@ -376,7 +412,7 @@ let sc = 'cancel', i = 0, lastK = '', lastWho = '', timer = 0;
 function render() {
   const dmode = sc === 'decide';
   document.body.classList.toggle('dmode', dmode);
-  for (const a of document.querySelectorAll('.tabs a')) { if (a.dataset.sc === sc) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  for (const a of document.querySelectorAll('.tabs a')) { if (a.dataset.sc === sc) { a.setAttribute('aria-current', 'page'); const n = a.parentElement; n.scrollLeft = Math.max(0, a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2); } else a.removeAttribute('aria-current'); }
   if (dmode) { stopAuto(); return; }
   const F = S[sc], s = F.steps[i], r = R[s.who], n = F.steps.length;
   if (F.still) stopAuto();
@@ -396,7 +432,7 @@ function render() {
   $('dots').innerHTML = F.steps.map((_, k) => `<button data-k="${k}" aria-label="${k + 1}단계"${k === i ? ' aria-current="step"' : ''}><i></i></button>`).join('');
   $('prev').disabled = i === 0;
   const last = i === n - 1;
-  $('next').textContent = last ? (F.next === 'decide' ? (MQ.matches ? '정할 것 →' : '정할 것 보기 →') : (MQ.matches ? '다음 흐름 →' : `다음 흐름: ${({cancel: '① 친선 취소 알림', confirm: '② 친선 확정 알림', speed: '③ 더 빠르게'})[F.next]} →`)) : '다음 →';
+  $('next').textContent = last ? (F.next === 'decide' ? (MQ.matches ? '정할 것 →' : '정할 것 보기 →') : (MQ.matches ? '다음 흐름 →' : `다음 흐름: ${({cancel: '① 친선 취소 알림', confirm: '② 친선 확정 알림', test: '③ 테스트 알림', fb: '④ 건의', speed: '⑤ 더 빠르게'})[F.next]} →`)) : '다음 →';
   fitScr();
   try { window.claude?.hot?.snapshot?.(() => ({sc, i})); } catch (e) {}
 }
@@ -412,7 +448,7 @@ function setSc(name, k) {
   render();
 }
 function fromHash() {
-  const m = location.hash.slice(1).match(/^(speed|confirm|cancel|decide)(?:-(\d+))?$/);
+  const m = location.hash.slice(1).match(/^(speed|confirm|test|fb|cancel|decide)(?:-(\d+))?$/);
   if (!m) return setSc('cancel', 0);
   const k = m[2] ? Math.min(+m[2] - 1, (S[m[1]]?.steps.length || 1) - 1) : 0;
   sc = m[1]; i = k; lastK = ''; lastWho = ''; render();
